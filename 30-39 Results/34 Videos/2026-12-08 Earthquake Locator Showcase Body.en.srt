@@ -1,0 +1,95 @@
+1
+00:00:02,505 --> 00:00:07,305
+This map shows one day of earthquakes in Southern California.
+
+2
+00:00:08,013 --> 00:00:16,013
+The day is a replay of recorded data from October 26, 2026. It is not a live feed.
+
+3
+00:00:16,727 --> 00:00:21,927
+12 stations recorded the ground motion. The app found 33 events.
+
+4
+00:00:22,651 --> 00:00:28,251
+Each station has three channels. Each channel gives 100 samples each second.
+
+5
+00:00:28,967 --> 00:00:34,567
+Machbase Neo keeps all 310 million raw samples in one tag table.
+
+6
+00:00:35,290 --> 00:00:40,890
+This strip shows the energy of the full network for 24 hours.
+
+7
+00:00:41,609 --> 00:00:48,809
+The app does not read the raw samples for this strip. It reads a one-second rollup.
+
+8
+00:00:49,519 --> 00:00:53,919
+The scan of the full day took 0.33 seconds.
+
+9
+00:00:54,625 --> 00:00:59,025
+Each mark above the strip is one located event.
+
+10
+00:00:59,741 --> 00:01:02,941
+Click an event on the map.
+
+11
+00:01:03,657 --> 00:01:09,257
+The Zoom-in shows the stored signal of each station, sorted by distance.
+
+12
+00:01:09,984 --> 00:01:15,184
+The app read 100,800 samples from Machbase Neo in 232 milliseconds.
+
+13
+00:01:15,894 --> 00:01:21,894
+The marks show the P and S wave arrivals that the detector picked.
+
+14
+00:01:22,611 --> 00:01:26,611
+You can show one channel or all three.
+
+15
+00:01:30,313 --> 00:01:37,113
+From these arrival times, the app calculates the position and the depth of the event.
+
+16
+00:01:37,816 --> 00:01:42,216
+Is this position correct? Switch on the USGS position.
+
+17
+00:01:42,933 --> 00:01:48,133
+The blue rings show the positions from the official USGS catalog.
+
+18
+00:01:48,848 --> 00:01:52,848
+For this event, the difference is 0.9 kilometers.
+
+19
+00:01:53,559 --> 00:02:00,359
+The app found 24 of the 33 USGS events. The median difference is 1.1 kilometers.
+
+20
+00:02:01,060 --> 00:02:05,860
+Now replay the day at 1800 times the real speed.
+
+21
+00:02:06,580 --> 00:02:12,980
+Each event appears at its time. The rings show the P and S waves.
+
+22
+00:02:16,295 --> 00:02:20,295
+Click the strip to move the replay clock.
+
+23
+00:02:21,883 --> 00:02:25,483
+One web page shows all of this.
+
+24
+00:02:26,192 --> 00:02:32,992
+The page sends SQL to Machbase Neo over HTTP. There is no other back end.

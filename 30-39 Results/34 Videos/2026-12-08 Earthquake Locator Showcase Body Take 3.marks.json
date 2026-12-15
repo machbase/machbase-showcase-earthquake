@@ -1,0 +1,322 @@
+{
+  "facts": {
+    "stations": 12,
+    "events": 33,
+    "samples": "310 M",
+    "millions": 310,
+    "scan": "0.42",
+    "usgs": 33,
+    "matched": 24,
+    "median": "1.1"
+  },
+  "values": {
+    "replayStart": 25671,
+    "replayEnd": 73678,
+    "n": "100,800",
+    "ms": "222",
+    "km": "0.9",
+    "hint": "P pick S pick · 100,800 samples in 222 ms"
+  },
+  "holdMs": 2000,
+  "marks": [
+    {
+      "scene": "a",
+      "title": "Overview",
+      "start": 2723
+    },
+    {
+      "scene": "b",
+      "title": "Day replay",
+      "start": 22076
+    },
+    {
+      "scene": "c",
+      "title": "Data in Machbase Neo",
+      "start": 78870
+    },
+    {
+      "scene": "d",
+      "title": "Select one event",
+      "start": 96197
+    },
+    {
+      "scene": "e",
+      "title": "USGS position",
+      "start": 120647
+    },
+    {
+      "scene": "f",
+      "title": "Close",
+      "start": 139180
+    },
+    {
+      "scene": "end",
+      "start": 147998
+    }
+  ],
+  "cursor": [
+    {
+      "t": 0,
+      "x": 960,
+      "y": 420,
+      "action": "move",
+      "start": 0
+    },
+    {
+      "t": 3648,
+      "x": 630,
+      "y": 341,
+      "action": "move",
+      "start": 2742
+    },
+    {
+      "t": 9162,
+      "x": 467,
+      "y": 31,
+      "action": "move",
+      "start": 8250
+    },
+    {
+      "t": 16674,
+      "x": 819,
+      "y": 347,
+      "action": "move",
+      "start": 15758
+    },
+    {
+      "t": 19697,
+      "x": 1752,
+      "y": 21,
+      "action": "move",
+      "start": 18585
+    },
+    {
+      "t": 22999,
+      "x": 393,
+      "y": 703,
+      "action": "move",
+      "start": 22090
+    },
+    {
+      "t": 25323,
+      "x": 241,
+      "y": 703,
+      "action": "move",
+      "start": 24519
+    },
+    {
+      "t": 25586,
+      "x": 241,
+      "y": 703,
+      "action": "click"
+    },
+    {
+      "t": 27018,
+      "x": 750,
+      "y": 341,
+      "action": "move",
+      "start": 25675
+    },
+    {
+      "t": 76303,
+      "x": 670,
+      "y": 703,
+      "action": "move",
+      "start": 75198
+    },
+    {
+      "t": 76566,
+      "x": 670,
+      "y": 703,
+      "action": "click"
+    },
+    {
+      "t": 79791,
+      "x": 290,
+      "y": 873,
+      "action": "move",
+      "start": 78876
+    },
+    {
+      "t": 84091,
+      "x": 1648,
+      "y": 21,
+      "action": "move",
+      "start": 83183
+    },
+    {
+      "t": 90795,
+      "x": 960,
+      "y": 786,
+      "action": "move",
+      "start": 89892
+    },
+    {
+      "t": 97414,
+      "x": 759,
+      "y": 332,
+      "action": "move",
+      "start": 96199
+    },
+    {
+      "t": 97676,
+      "x": 759,
+      "y": 332,
+      "action": "click"
+    },
+    {
+      "t": 101430,
+      "x": 1856,
+      "y": 873,
+      "action": "move",
+      "start": 100514
+    },
+    {
+      "t": 110138,
+      "x": 488,
+      "y": 920,
+      "action": "move",
+      "start": 109232
+    },
+    {
+      "t": 115281,
+      "x": 1632,
+      "y": 630,
+      "action": "move",
+      "start": 114358
+    },
+    {
+      "t": 121555,
+      "x": 617,
+      "y": 31,
+      "action": "move",
+      "start": 120652
+    },
+    {
+      "t": 123381,
+      "x": 617,
+      "y": 31,
+      "action": "move",
+      "start": 123273
+    },
+    {
+      "t": 123645,
+      "x": 617,
+      "y": 31,
+      "action": "click"
+    },
+    {
+      "t": 126287,
+      "x": 771,
+      "y": 346,
+      "action": "move",
+      "start": 125363
+    },
+    {
+      "t": 132181,
+      "x": 1632,
+      "y": 651,
+      "action": "move",
+      "start": 131272
+    },
+    {
+      "t": 140491,
+      "x": 750,
+      "y": 341,
+      "action": "move",
+      "start": 139185
+    }
+  ],
+  "subtitles": [
+    {
+      "en": "This map shows one day of earthquakes in Southern California.",
+      "ko": "지도에 보이는 것은 남부 캘리포니아에서 하루 동안 일어난 지진입니다.",
+      "start": 2724,
+      "end": 7524
+    },
+    {
+      "en": "The data is one day of public recordings from the Southern California Earthquake Data Center.",
+      "ko": "데이터는 남부 캘리포니아 지진 데이터 센터(SCEDC)가 공개한 하루치 기록을 사용했습니다.",
+      "start": 8242,
+      "end": 15042
+    },
+    {
+      "en": "12 stations recorded the ground motion, and the app located 33 events.",
+      "ko": "12개 관측소가 지면의 움직임을 기록했고, 앱은 이 기록에서 33건의 이벤트를 찾아냈습니다.",
+      "start": 15756,
+      "end": 21356
+    },
+    {
+      "en": "First, replay the day at 1,800 times real speed. In 48 seconds, you can watch the seismic activity of the whole day.",
+      "ko": "먼저 하루를 실제보다 1,800배 빠르게 재생해 보겠습니다. 이렇게 하면 하루 동안의 지진 활동을 48초 만에 볼 수 있습니다.",
+      "start": 22076,
+      "end": 31676
+    },
+    {
+      "en": "Each station sends 300 samples every second.",
+      "ko": "관측소 한 곳에서 1초마다 300개의 샘플이 들어옵니다.",
+      "start": 78870,
+      "end": 82470
+    },
+    {
+      "en": "Machbase Neo stores all 310 million samples of the day in one table.",
+      "ko": "이렇게 쌓인 하루치 샘플 약 3억 1천만 개를 Machbase Neo의 테이블 하나에 모두 저장했습니다.",
+      "start": 83177,
+      "end": 89177
+    },
+    {
+      "en": "This strip shows the energy of the whole network over 24 hours.",
+      "ko": "이 띠에서는 관측망 전체의 에너지를 24시간에 걸쳐 한눈에 볼 수 있습니다.",
+      "start": 89888,
+      "end": 95488
+    },
+    {
+      "en": "Now click one event on the map.",
+      "ko": "이제 지도에서 이벤트 하나를 클릭해 보겠습니다.",
+      "start": 96197,
+      "end": 99797
+    },
+    {
+      "en": "The app asks Machbase Neo for the signal of every station. 100,800 samples come back in 222 milliseconds.",
+      "ko": "앱이 Machbase Neo에 모든 관측소의 신호를 요청했고, 샘플 100,800개를 222밀리초 만에 받아 왔습니다.",
+      "start": 100507,
+      "end": 108507
+    },
+    {
+      "en": "The marks are the P and S wave arrivals.",
+      "ko": "파형 위의 표시는 P파와 S파가 도착한 시각입니다.",
+      "start": 109230,
+      "end": 113630
+    },
+    {
+      "en": "From these arrival times, the app calculates the position and the depth.",
+      "ko": "앱은 이 도착 시각으로 지진의 위치와 깊이를 계산했습니다.",
+      "start": 114342,
+      "end": 119942
+    },
+    {
+      "en": "Is this position correct? Switch on USGS position.",
+      "ko": "이 위치가 정확한지, USGS position 스위치를 켜서 확인해 보겠습니다.",
+      "start": 120647,
+      "end": 124647
+    },
+    {
+      "en": "The blue rings are the positions from the official USGS catalog.",
+      "ko": "파란 원은 공식 USGS 목록에 올라 있는 위치입니다.",
+      "start": 125361,
+      "end": 130561
+    },
+    {
+      "en": "For this event, the difference is 0.9 kilometers. Across the day, the median is 1.1 kilometers.",
+      "ko": "이 이벤트에서는 0.9킬로미터 차이가 났고, 하루 전체로 보면 중앙값은 1.1킬로미터였습니다.",
+      "start": 131268,
+      "end": 138468
+    },
+    {
+      "en": "This is possible because of Machbase Neo's fast ingestion and efficient queries.",
+      "ko": "이 모든 것은 Machbase Neo의 빠른 데이터 수집과 효율적인 쿼리 성능 덕분에 가능했습니다.",
+      "start": 139180,
+      "end": 144780
+    }
+  ]
+}

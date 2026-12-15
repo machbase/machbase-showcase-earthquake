@@ -1,0 +1,43 @@
+1
+00:00:02,717 --> 00:00:07,517
+This map shows one day of earthquakes in Southern California.
+
+2
+00:00:08,240 --> 00:00:15,040
+The data is one day of public recordings from the Southern California Earthquake Data Center.
+
+3
+00:00:15,749 --> 00:00:21,349
+12 stations recorded the ground motion, and the app located 33 events.
+
+4
+00:00:22,062 --> 00:00:32,862
+You can press this button to replay the day, and you can change the speed here. It is now set to 1,800 times real speed.
+
+5
+00:01:01,520 --> 00:01:07,120
+You can click an event on the map to see its waveforms.
+
+6
+00:01:07,835 --> 00:01:20,235
+The screen shows the information about the data. Machbase Neo stores 310 million samples for this day, and the 100,800 samples of this event came back in 337 milliseconds.
+
+7
+00:01:20,953 --> 00:01:30,153
+The marks are the P and S wave arrivals. From these arrival times, the app calculates the position and the depth.
+
+8
+00:01:30,855 --> 00:01:40,055
+To check this position, you can switch on USGS position. The blue rings show the positions from the official USGS catalog.
+
+9
+00:01:40,761 --> 00:01:47,961
+For this event, the difference is 0.9 kilometers. Across the day, the median is 1.1 kilometers.
+
+10
+00:01:53,154 --> 00:02:01,154
+With this app, you can analyze a massive amount of seismic data and follow each earthquake in it.
+
+11
+00:02:01,858 --> 00:02:07,458
+This is possible because of Machbase Neo's fast ingestion and efficient queries.

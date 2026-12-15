@@ -1,0 +1,205 @@
+{
+  "facts": {
+    "stations": 12,
+    "events": 33,
+    "samples": "310 M",
+    "millions": 310,
+    "scan": "0.33",
+    "usgs": 33,
+    "matched": 24,
+    "median": "1.1"
+  },
+  "values": {
+    "n": "100,800",
+    "ms": "232",
+    "km": "0.9"
+  },
+  "holdMs": 2000,
+  "marks": [
+    {
+      "scene": "a",
+      "title": "Overview",
+      "start": 2505
+    },
+    {
+      "scene": "b",
+      "title": "Data in Machbase Neo",
+      "start": 22651
+    },
+    {
+      "scene": "c",
+      "title": "Network energy strip",
+      "start": 35290
+    },
+    {
+      "scene": "d",
+      "title": "Select one event",
+      "start": 59741
+    },
+    {
+      "scene": "e",
+      "title": "USGS position",
+      "start": 97816
+    },
+    {
+      "scene": "f",
+      "title": "Day replay",
+      "start": 121060
+    },
+    {
+      "scene": "g",
+      "title": "Close",
+      "start": 141883
+    },
+    {
+      "scene": "end",
+      "start": 157428
+    }
+  ],
+  "subtitles": [
+    {
+      "en": "This map shows one day of earthquakes in Southern California.",
+      "ko": "이 지도는 남부 캘리포니아에서 하루 동안 일어난 지진을 보여 줍니다.",
+      "start": 2505,
+      "end": 7305
+    },
+    {
+      "en": "The day is a replay of recorded data from October 26, 2026. It is not a live feed.",
+      "ko": "이 하루는 2026년 10월 26일에 기록된 데이터를 다시 재생한 것입니다. 실시간 데이터가 아닙니다.",
+      "start": 8013,
+      "end": 16013
+    },
+    {
+      "en": "12 stations recorded the ground motion. The app found 33 events.",
+      "ko": "12개 관측소가 지면의 움직임을 기록했습니다. 앱은 33건의 이벤트를 찾았습니다.",
+      "start": 16727,
+      "end": 21927
+    },
+    {
+      "en": "Each station has three channels. Each channel gives 100 samples each second.",
+      "ko": "각 관측소에는 채널이 세 개 있습니다. 각 채널은 1초에 100개의 샘플을 보냅니다.",
+      "start": 22651,
+      "end": 28251
+    },
+    {
+      "en": "Machbase Neo keeps all 310 million raw samples in one tag table.",
+      "ko": "Machbase Neo는 약 3.1억 개의 원본 샘플을 태그 테이블 하나에 모두 저장합니다.",
+      "start": 28967,
+      "end": 34567
+    },
+    {
+      "en": "This strip shows the energy of the full network for 24 hours.",
+      "ko": "이 띠는 전체 관측망의 에너지를 24시간에 걸쳐 보여 줍니다.",
+      "start": 35290,
+      "end": 40890
+    },
+    {
+      "en": "The app does not read the raw samples for this strip. It reads a one-second rollup.",
+      "ko": "앱은 이 띠를 그릴 때 원본 샘플을 읽지 않습니다. 1초 단위 롤업을 읽습니다.",
+      "start": 41609,
+      "end": 48809
+    },
+    {
+      "en": "The scan of the full day took 0.33 seconds.",
+      "ko": "하루 전체를 스캔하는 데 0.33초가 걸렸습니다.",
+      "start": 49519,
+      "end": 53919
+    },
+    {
+      "en": "Each mark above the strip is one located event.",
+      "ko": "띠 위의 표시 하나가 위치를 찾은 이벤트 하나입니다.",
+      "start": 54625,
+      "end": 59025
+    },
+    {
+      "en": "Click an event on the map.",
+      "ko": "지도에서 이벤트 하나를 클릭합니다.",
+      "start": 59741,
+      "end": 62941
+    },
+    {
+      "en": "The Zoom-in shows the stored signal of each station, sorted by distance.",
+      "ko": "Zoom-in은 저장된 각 관측소의 신호를 거리 순서로 보여 줍니다.",
+      "start": 63657,
+      "end": 69257
+    },
+    {
+      "en": "The app read 100,800 samples from Machbase Neo in 232 milliseconds.",
+      "ko": "앱은 Machbase Neo에서 샘플 100,800개를 232밀리초 만에 읽었습니다.",
+      "start": 69984,
+      "end": 75184
+    },
+    {
+      "en": "The marks show the P and S wave arrivals that the detector picked.",
+      "ko": "표시는 검출기가 찾아낸 P파와 S파의 도착 시각입니다.",
+      "start": 75894,
+      "end": 81894
+    },
+    {
+      "en": "You can show one channel or all three.",
+      "ko": "채널 하나만 볼 수도 있고, 세 개를 모두 볼 수도 있습니다.",
+      "start": 82611,
+      "end": 86611
+    },
+    {
+      "en": "From these arrival times, the app calculates the position and the depth of the event.",
+      "ko": "앱은 이 도착 시각으로 이벤트의 위치와 깊이를 계산합니다.",
+      "start": 90313,
+      "end": 97113
+    },
+    {
+      "en": "Is this position correct? Switch on the USGS position.",
+      "ko": "이 위치는 정확할까요? USGS position 스위치를 켭니다.",
+      "start": 97816,
+      "end": 102216
+    },
+    {
+      "en": "The blue rings show the positions from the official USGS catalog.",
+      "ko": "파란 원은 공식 USGS 목록에 있는 위치입니다.",
+      "start": 102933,
+      "end": 108133
+    },
+    {
+      "en": "For this event, the difference is 0.9 kilometers.",
+      "ko": "이 이벤트에서 두 위치의 차이는 0.9킬로미터입니다.",
+      "start": 108848,
+      "end": 112848
+    },
+    {
+      "en": "The app found 24 of the 33 USGS events. The median difference is 1.1 kilometers.",
+      "ko": "앱은 USGS 이벤트 33건 가운데 24건을 찾았습니다. 위치 차이의 중앙값은 1.1킬로미터입니다.",
+      "start": 113559,
+      "end": 120359
+    },
+    {
+      "en": "Now replay the day at 1800 times the real speed.",
+      "ko": "이제 하루를 실제보다 1800배 빠르게 재생합니다.",
+      "start": 121060,
+      "end": 125860
+    },
+    {
+      "en": "Each event appears at its time. The rings show the P and S waves.",
+      "ko": "이벤트는 일어난 시각에 맞추어 나타납니다. 원은 P파와 S파를 나타냅니다.",
+      "start": 126580,
+      "end": 132980
+    },
+    {
+      "en": "Click the strip to move the replay clock.",
+      "ko": "띠를 클릭하면 재생 시각을 옮길 수 있습니다.",
+      "start": 136295,
+      "end": 140295
+    },
+    {
+      "en": "One web page shows all of this.",
+      "ko": "이 모든 것을 웹 페이지 하나가 보여 줍니다.",
+      "start": 141883,
+      "end": 145483
+    },
+    {
+      "en": "The page sends SQL to Machbase Neo over HTTP. There is no other back end.",
+      "ko": "페이지는 HTTP로 Machbase Neo에 SQL을 보냅니다. 다른 백엔드는 없습니다.",
+      "start": 146192,
+      "end": 152992
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+# Downloaded data (large, can be downloaded again with download.py)
+10-19 Data/11 Waveforms/
+node_modules/

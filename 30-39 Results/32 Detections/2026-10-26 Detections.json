@@ -1,0 +1,4520 @@
+{
+ "day": "2026-10-26",
+ "timing": {
+  "coarse_query_s": 1.19,
+  "coarse_rows_returned": 1034061,
+  "coarse_samples_covered": 103402804,
+  "triggers_per_station": {
+   "ANG": 433,
+   "BOR": 142,
+   "CSH": 236,
+   "DGR": 228,
+   "DNR": 492,
+   "IDY": 895,
+   "MOR": 35,
+   "MTG": 201,
+   "PALA": 70,
+   "PLM": 257,
+   "PMD": 121,
+   "RHR": 103
+  },
+  "candidates": 165,
+  "events": 33,
+  "total_s": 162.8,
+  "window_query_mean_s": 0.27
+ },
+ "events": [
+  {
+   "origin": "2026-10-26T01:06:03.182Z",
+   "origin_epoch": 1792976763.1821182,
+   "lat": 33.54241,
+   "lon": -116.7121,
+   "depth": 8.07,
+   "ml": 0.41,
+   "n_ml": 12,
+   "rms": 0.142,
+   "err_h": 0.69,
+   "err_z": 1.4,
+   "gap": 160,
+   "n_p": 5,
+   "n_s": 8,
+   "stack": 10.56,
+   "type": "earthquake",
+   "quality": "B",
+   "quarry_km": null,
+   "local_time": "2026-10-25 18:06:03 PDT",
+   "trigger_stations": [
+    "ANG",
+    "CSH",
+    "DNR",
+    "MTG",
+    "PMD"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "P",
+     "time": 1792976765.49,
+     "residual": 0.095,
+     "weight": 1.01
+    },
+    {
+     "station": "DNR",
+     "phase": "S",
+     "time": 1792976767.01,
+     "residual": -0.001,
+     "weight": 0.41
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1792976766.56,
+     "residual": 0.035,
+     "weight": 0.93
+    },
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1792976768.74,
+     "residual": -0.226,
+     "weight": 0.6
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1792976765.7,
+     "residual": 0.101,
+     "weight": 1.2
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1792976767.34,
+     "residual": -0.023,
+     "weight": 0.6
+    },
+    {
+     "station": "PLM",
+     "phase": "P",
+     "time": 1792976768.08,
+     "residual": 0.068,
+     "weight": 0.5
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1792976771.25,
+     "residual": -0.288,
+     "weight": 0.55
+    },
+    {
+     "station": "MTG",
+     "phase": "P",
+     "time": 1792976770.26,
+     "residual": 0.24,
+     "weight": 0.75
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1792976774.83,
+     "residual": -0.181,
+     "weight": 0.47
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1792976773.19,
+     "residual": -0.072,
+     "weight": 0.47
+    },
+    {
+     "station": "DGR",
+     "phase": "S",
+     "time": 1792976772.47,
+     "residual": -0.059,
+     "weight": 0.28
+    },
+    {
+     "station": "RHR",
+     "phase": "S",
+     "time": 1792976778.16,
+     "residual": -0.054,
+     "weight": 0.37
+    }
+   ],
+   "id": "MB20261026010603"
+  },
+  {
+   "origin": "2026-10-26T01:39:30.450Z",
+   "origin_epoch": 1792978770.4505625,
+   "lat": 33.59299,
+   "lon": -116.75902,
+   "depth": 12.08,
+   "ml": 1.29,
+   "n_ml": 12,
+   "rms": 0.172,
+   "err_h": 0.51,
+   "err_z": 1.12,
+   "gap": 144,
+   "n_p": 8,
+   "n_s": 10,
+   "stack": 13.19,
+   "type": "earthquake",
+   "quality": "A",
+   "quarry_km": null,
+   "local_time": "2026-10-25 18:39:30 PDT",
+   "trigger_stations": [
+    "ANG",
+    "BOR",
+    "CSH",
+    "DGR",
+    "DNR",
+    "MTG",
+    "PALA",
+    "PLM",
+    "PMD",
+    "RHR"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "P",
+     "time": 1792978773.82,
+     "residual": 0.23,
+     "weight": 1.2
+    },
+    {
+     "station": "DNR",
+     "phase": "S",
+     "time": 1792978776.26,
+     "residual": 0.379,
+     "weight": 0.6
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1792978774.14,
+     "residual": -0.014,
+     "weight": 1.2
+    },
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1792978776.65,
+     "residual": -0.207,
+     "weight": 0.6
+    },
+    {
+     "station": "IDY",
+     "phase": "S",
+     "time": 1792978777.07,
+     "residual": -0.1,
+     "weight": 0.24
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1792978773.39,
+     "residual": -0.009,
+     "weight": 1.2
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1792978775.35,
+     "residual": -0.201,
+     "weight": 0.6
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1792978779.62,
+     "residual": -0.276,
+     "weight": 0.42
+    },
+    {
+     "station": "MTG",
+     "phase": "P",
+     "time": 1792978778.32,
+     "residual": -0.056,
+     "weight": 1.2
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1792978784.01,
+     "residual": -0.151,
+     "weight": 0.6
+    },
+    {
+     "station": "BOR",
+     "phase": "P",
+     "time": 1792978778.85,
+     "residual": 0.149,
+     "weight": 0.76
+    },
+    {
+     "station": "BOR",
+     "phase": "S",
+     "time": 1792978784.47,
+     "residual": -0.253,
+     "weight": 0.43
+    },
+    {
+     "station": "PMD",
+     "phase": "P",
+     "time": 1792978776.79,
+     "residual": -0.026,
+     "weight": 1.2
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1792978781.17,
+     "residual": -0.293,
+     "weight": 0.38
+    },
+    {
+     "station": "DGR",
+     "phase": "P",
+     "time": 1792978775.1,
+     "residual": 0.009,
+     "weight": 1.2
+    },
+    {
+     "station": "DGR",
+     "phase": "S",
+     "time": 1792978778.26,
+     "residual": -0.218,
+     "weight": 0.6
+    },
+    {
+     "station": "PALA",
+     "phase": "P",
+     "time": 1792978776.72,
+     "residual": 0.152,
+     "weight": 1.2
+    },
+    {
+     "station": "PALA",
+     "phase": "S",
+     "time": 1792978781.27,
+     "residual": 0.236,
+     "weight": 0.59
+    }
+   ],
+   "id": "MB20261026013930"
+  },
+  {
+   "origin": "2026-10-26T02:24:14.703Z",
+   "origin_epoch": 1792981454.7031314,
+   "lat": 33.58364,
+   "lon": -116.79784,
+   "depth": 4.25,
+   "ml": 0.29,
+   "n_ml": 12,
+   "rms": 0.199,
+   "err_h": 0.89,
+   "err_z": 1.31,
+   "gap": 140,
+   "n_p": 4,
+   "n_s": 6,
+   "stack": 5.83,
+   "type": "earthquake",
+   "quality": "C",
+   "quarry_km": null,
+   "local_time": "2026-10-25 19:24:14 PDT",
+   "trigger_stations": [
+    "ANG",
+    "CSH",
+    "DGR",
+    "PALA",
+    "PMD"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "S",
+     "time": 1792981460.61,
+     "residual": 0.412,
+     "weight": 0.34
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1792981458.81,
+     "residual": 0.104,
+     "weight": 0.45
+    },
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1792981461.55,
+     "residual": -0.077,
+     "weight": 0.6
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1792981456.72,
+     "residual": 0.018,
+     "weight": 0.6
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1792981457.96,
+     "residual": -0.201,
+     "weight": 0.6
+    },
+    {
+     "station": "MTG",
+     "phase": "P",
+     "time": 1792981462.63,
+     "residual": -0.009,
+     "weight": 0.52
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1792981466.53,
+     "residual": -0.18,
+     "weight": 0.3
+    },
+    {
+     "station": "DGR",
+     "phase": "P",
+     "time": 1792981458.72,
+     "residual": 0.009,
+     "weight": 0.67
+    },
+    {
+     "station": "DGR",
+     "phase": "S",
+     "time": 1792981461.4,
+     "residual": -0.237,
+     "weight": 0.35
+    },
+    {
+     "station": "PALA",
+     "phase": "S",
+     "time": 1792981464.78,
+     "residual": 0.453,
+     "weight": 0.33
+    }
+   ],
+   "id": "MB20261026022414"
+  },
+  {
+   "origin": "2026-10-26T02:26:40.939Z",
+   "origin_epoch": 1792981600.9399116,
+   "lat": 33.71854,
+   "lon": -116.81132,
+   "depth": 15.75,
+   "ml": 1.44,
+   "n_ml": 12,
+   "rms": 0.267,
+   "err_h": 1.26,
+   "err_z": 1.0,
+   "gap": 214,
+   "n_p": 10,
+   "n_s": 11,
+   "stack": 15.2,
+   "type": "earthquake",
+   "quality": "B",
+   "quarry_km": null,
+   "local_time": "2026-10-25 19:26:40 PDT",
+   "trigger_stations": [
+    "ANG",
+    "BOR",
+    "CSH",
+    "DGR",
+    "DNR",
+    "IDY",
+    "MTG",
+    "PALA",
+    "PLM",
+    "PMD",
+    "RHR"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "P",
+     "time": 1792981606.23,
+     "residual": 0.32,
+     "weight": 1.2
+    },
+    {
+     "station": "DNR",
+     "phase": "S",
+     "time": 1792981610.33,
+     "residual": 0.791,
+     "weight": 0.56
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1792981605.67,
+     "residual": -0.016,
+     "weight": 1.2
+    },
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1792981609.13,
+     "residual": -0.022,
+     "weight": 0.6
+    },
+    {
+     "station": "IDY",
+     "phase": "S",
+     "time": 1792981607.1,
+     "residual": 0.354,
+     "weight": 0.6
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1792981605.9,
+     "residual": 0.011,
+     "weight": 1.2
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1792981609.21,
+     "residual": -0.292,
+     "weight": 0.6
+    },
+    {
+     "station": "PLM",
+     "phase": "P",
+     "time": 1792981608.48,
+     "residual": 0.005,
+     "weight": 1.2
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1792981613.73,
+     "residual": -0.246,
+     "weight": 0.29
+    },
+    {
+     "station": "MTG",
+     "phase": "P",
+     "time": 1792981611.26,
+     "residual": 0.056,
+     "weight": 1.15
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1792981618.41,
+     "residual": -0.287,
+     "weight": 0.37
+    },
+    {
+     "station": "BOR",
+     "phase": "P",
+     "time": 1792981611.58,
+     "residual": 0.189,
+     "weight": 1.2
+    },
+    {
+     "station": "BOR",
+     "phase": "S",
+     "time": 1792981618.88,
+     "residual": -0.14,
+     "weight": 0.6
+    },
+    {
+     "station": "PMD",
+     "phase": "P",
+     "time": 1792981608.24,
+     "residual": 0.0,
+     "weight": 1.2
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1792981613.51,
+     "residual": -0.059,
+     "weight": 0.6
+    },
+    {
+     "station": "DGR",
+     "phase": "P",
+     "time": 1792981605.28,
+     "residual": 0.003,
+     "weight": 1.2
+    },
+    {
+     "station": "DGR",
+     "phase": "S",
+     "time": 1792981608.36,
+     "residual": -0.083,
+     "weight": 0.6
+    },
+    {
+     "station": "PALA",
+     "phase": "P",
+     "time": 1792981608.45,
+     "residual": 0.015,
+     "weight": 1.2
+    },
+    {
+     "station": "PALA",
+     "phase": "S",
+     "time": 1792981614.22,
+     "residual": 0.313,
+     "weight": 0.27
+    },
+    {
+     "station": "RHR",
+     "phase": "P",
+     "time": 1792981610.35,
+     "residual": -0.495,
+     "weight": 0.83
+    },
+    {
+     "station": "RHR",
+     "phase": "S",
+     "time": 1792981617.38,
+     "residual": -0.696,
+     "weight": 0.6
+    }
+   ],
+   "id": "MB20261026022640"
+  },
+  {
+   "origin": "2026-10-26T03:00:07.481Z",
+   "origin_epoch": 1792983607.481683,
+   "lat": 33.54092,
+   "lon": -116.70619,
+   "depth": 7.0,
+   "ml": 0.37,
+   "n_ml": 12,
+   "rms": 0.109,
+   "err_h": 0.79,
+   "err_z": 2.13,
+   "gap": 178,
+   "n_p": 4,
+   "n_s": 5,
+   "stack": 6.42,
+   "type": "earthquake",
+   "quality": "C",
+   "quarry_km": null,
+   "local_time": "2026-10-25 20:00:07 PDT",
+   "trigger_stations": [
+    "ANG",
+    "CSH",
+    "IDY"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "P",
+     "time": 1792983609.72,
+     "residual": 0.186,
+     "weight": 0.46
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1792983610.74,
+     "residual": 0.0,
+     "weight": 1.2
+    },
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1792983612.95,
+     "residual": -0.169,
+     "weight": 0.27
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1792983609.88,
+     "residual": 0.005,
+     "weight": 1.2
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1792983611.43,
+     "residual": -0.193,
+     "weight": 0.6
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1792983615.63,
+     "residual": -0.217,
+     "weight": 0.26
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1792983619.25,
+     "residual": 0.028,
+     "weight": 0.32
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1792983617.33,
+     "residual": -0.082,
+     "weight": 0.38
+    },
+    {
+     "station": "DGR",
+     "phase": "P",
+     "time": 1792983612.99,
+     "residual": 0.032,
+     "weight": 0.47
+    }
+   ],
+   "id": "MB20261026030007"
+  },
+  {
+   "origin": "2026-10-26T04:00:07.081Z",
+   "origin_epoch": 1792987207.0814786,
+   "lat": 33.54092,
+   "lon": -116.70349,
+   "depth": 7.5,
+   "ml": 0.43,
+   "n_ml": 12,
+   "rms": 0.197,
+   "err_h": 1.31,
+   "err_z": 2.26,
+   "gap": 154,
+   "n_p": 4,
+   "n_s": 8,
+   "stack": 8.82,
+   "type": "earthquake",
+   "quality": "C",
+   "quarry_km": null,
+   "local_time": "2026-10-25 21:00:07 PDT",
+   "trigger_stations": [
+    "ANG",
+    "CSH",
+    "DNR",
+    "PMD"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "P",
+     "time": 1792987209.27,
+     "residual": 0.116,
+     "weight": 0.51
+    },
+    {
+     "station": "DNR",
+     "phase": "S",
+     "time": 1792987210.75,
+     "residual": 0.083,
+     "weight": 0.41
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1792987210.34,
+     "residual": 0.005,
+     "weight": 1.2
+    },
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1792987212.46,
+     "residual": -0.249,
+     "weight": 0.6
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1792987209.54,
+     "residual": -0.003,
+     "weight": 0.97
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1792987211.11,
+     "residual": -0.229,
+     "weight": 0.6
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1792987215.61,
+     "residual": 0.109,
+     "weight": 0.24
+    },
+    {
+     "station": "MTG",
+     "phase": "P",
+     "time": 1792987213.87,
+     "residual": 0.003,
+     "weight": 0.45
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1792987218.74,
+     "residual": -0.081,
+     "weight": 0.31
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1792987216.91,
+     "residual": -0.049,
+     "weight": 0.47
+    },
+    {
+     "station": "PALA",
+     "phase": "S",
+     "time": 1792987218.31,
+     "residual": 0.628,
+     "weight": 0.35
+    },
+    {
+     "station": "RHR",
+     "phase": "S",
+     "time": 1792987221.97,
+     "residual": -0.294,
+     "weight": 0.24
+    }
+   ],
+   "id": "MB20261026040007"
+  },
+  {
+   "origin": "2026-10-26T04:11:56.542Z",
+   "origin_epoch": 1792987916.542833,
+   "lat": 33.53867,
+   "lon": -116.70619,
+   "depth": 8.25,
+   "ml": 0.34,
+   "n_ml": 12,
+   "rms": 0.155,
+   "err_h": 1.13,
+   "err_z": 1.83,
+   "gap": 154,
+   "n_p": 4,
+   "n_s": 6,
+   "stack": 7.27,
+   "type": "earthquake",
+   "quality": "C",
+   "quarry_km": null,
+   "local_time": "2026-10-25 21:11:56 PDT",
+   "trigger_stations": [
+    "ANG",
+    "CSH",
+    "DNR",
+    "PMD"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "P",
+     "time": 1792987918.88,
+     "residual": 0.147,
+     "weight": 0.52
+    },
+    {
+     "station": "DNR",
+     "phase": "S",
+     "time": 1792987920.36,
+     "residual": 0.029,
+     "weight": 0.6
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1792987919.91,
+     "residual": 0.024,
+     "weight": 0.91
+    },
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1792987922.03,
+     "residual": -0.297,
+     "weight": 0.6
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1792987919.02,
+     "residual": 0.001,
+     "weight": 0.97
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1792987920.72,
+     "residual": -0.106,
+     "weight": 0.6
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1792987924.61,
+     "residual": -0.288,
+     "weight": 0.31
+    },
+    {
+     "station": "MTG",
+     "phase": "P",
+     "time": 1792987923.62,
+     "residual": 0.315,
+     "weight": 0.46
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1792987928.24,
+     "residual": -0.001,
+     "weight": 0.4
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1792987926.49,
+     "residual": -0.04,
+     "weight": 0.6
+    }
+   ],
+   "id": "MB20261026041156"
+  },
+  {
+   "origin": "2026-10-26T04:31:17.768Z",
+   "origin_epoch": 1792989077.7684407,
+   "lat": 33.53417,
+   "lon": -117.00541,
+   "depth": 3.75,
+   "ml": 1.14,
+   "n_ml": 12,
+   "rms": 0.175,
+   "err_h": 0.52,
+   "err_z": 0.75,
+   "gap": 148,
+   "n_p": 9,
+   "n_s": 7,
+   "stack": 11.96,
+   "type": "earthquake",
+   "quality": "A",
+   "quarry_km": null,
+   "local_time": "2026-10-25 21:31:17 PDT",
+   "trigger_stations": [
+    "ANG",
+    "CSH",
+    "DGR",
+    "DNR",
+    "MTG",
+    "PALA",
+    "PLM",
+    "PMD",
+    "RHR"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "P",
+     "time": 1792989084.45,
+     "residual": 0.259,
+     "weight": 0.79
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1792989084.96,
+     "residual": -0.087,
+     "weight": 1.2
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1792989081.41,
+     "residual": 0.002,
+     "weight": 1.2
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1792989084.01,
+     "residual": -0.054,
+     "weight": 0.6
+    },
+    {
+     "station": "PLM",
+     "phase": "P",
+     "time": 1792989082.39,
+     "residual": -0.111,
+     "weight": 1.08
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1792989085.76,
+     "residual": -0.196,
+     "weight": 0.37
+    },
+    {
+     "station": "MTG",
+     "phase": "P",
+     "time": 1792989086.52,
+     "residual": -0.012,
+     "weight": 1.2
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1792989093.37,
+     "residual": 0.441,
+     "weight": 0.35
+    },
+    {
+     "station": "BOR",
+     "phase": "S",
+     "time": 1792989096.44,
+     "residual": 0.44,
+     "weight": 0.3
+    },
+    {
+     "station": "PMD",
+     "phase": "P",
+     "time": 1792989088.17,
+     "residual": 0.249,
+     "weight": 1.01
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1792989095.33,
+     "residual": -0.002,
+     "weight": 0.42
+    },
+    {
+     "station": "DGR",
+     "phase": "P",
+     "time": 1792989080.34,
+     "residual": 0.014,
+     "weight": 1.2
+    },
+    {
+     "station": "DGR",
+     "phase": "S",
+     "time": 1792989082.11,
+     "residual": -0.084,
+     "weight": 0.41
+    },
+    {
+     "station": "PALA",
+     "phase": "P",
+     "time": 1792989081.21,
+     "residual": 0.296,
+     "weight": 1.2
+    },
+    {
+     "station": "RHR",
+     "phase": "P",
+     "time": 1792989083.45,
+     "residual": 0.019,
+     "weight": 1.2
+    },
+    {
+     "station": "RHR",
+     "phase": "S",
+     "time": 1792989087.41,
+     "residual": -0.154,
+     "weight": 0.48
+    }
+   ],
+   "id": "MB20261026043117"
+  },
+  {
+   "origin": "2026-10-26T04:44:23.980Z",
+   "origin_epoch": 1792989863.9808555,
+   "lat": 33.54317,
+   "lon": -117.0108,
+   "depth": 5.25,
+   "ml": 1.18,
+   "n_ml": 12,
+   "rms": 0.254,
+   "err_h": 1.37,
+   "err_z": 2.25,
+   "gap": 152,
+   "n_p": 9,
+   "n_s": 11,
+   "stack": 10.87,
+   "type": "earthquake",
+   "quality": "B",
+   "quarry_km": null,
+   "local_time": "2026-10-25 21:44:23 PDT",
+   "trigger_stations": [
+    "ANG",
+    "CSH",
+    "DGR",
+    "DNR",
+    "IDY",
+    "PALA",
+    "PLM",
+    "RHR"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "S",
+     "time": 1792989875.65,
+     "residual": 0.677,
+     "weight": 0.24
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1792989871.1,
+     "residual": -0.055,
+     "weight": 0.6
+    },
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1792989876.18,
+     "residual": -0.213,
+     "weight": 0.33
+    },
+    {
+     "station": "IDY",
+     "phase": "S",
+     "time": 1792989875.13,
+     "residual": 0.001,
+     "weight": 0.47
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1792989867.53,
+     "residual": -0.213,
+     "weight": 1.2
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1792989870.13,
+     "residual": -0.36,
+     "weight": 0.6
+    },
+    {
+     "station": "PLM",
+     "phase": "P",
+     "time": 1792989868.5,
+     "residual": -0.292,
+     "weight": 1.2
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1792989871.95,
+     "residual": -0.353,
+     "weight": 0.36
+    },
+    {
+     "station": "MTG",
+     "phase": "P",
+     "time": 1792989872.8,
+     "residual": 0.017,
+     "weight": 1.2
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1792989879.48,
+     "residual": 0.272,
+     "weight": 0.38
+    },
+    {
+     "station": "BOR",
+     "phase": "P",
+     "time": 1792989875.04,
+     "residual": 0.508,
+     "weight": 0.6
+    },
+    {
+     "station": "BOR",
+     "phase": "S",
+     "time": 1792989882.55,
+     "residual": 0.315,
+     "weight": 0.31
+    },
+    {
+     "station": "PMD",
+     "phase": "P",
+     "time": 1792989874.3,
+     "residual": 0.254,
+     "weight": 0.59
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1792989881.46,
+     "residual": 0.067,
+     "weight": 0.41
+    },
+    {
+     "station": "DGR",
+     "phase": "P",
+     "time": 1792989866.46,
+     "residual": -0.001,
+     "weight": 1.2
+    },
+    {
+     "station": "DGR",
+     "phase": "S",
+     "time": 1792989868.24,
+     "residual": -0.031,
+     "weight": 0.42
+    },
+    {
+     "station": "PALA",
+     "phase": "P",
+     "time": 1792989867.33,
+     "residual": 0.001,
+     "weight": 1.2
+    },
+    {
+     "station": "PALA",
+     "phase": "S",
+     "time": 1792989870.44,
+     "residual": 0.667,
+     "weight": 0.43
+    },
+    {
+     "station": "RHR",
+     "phase": "P",
+     "time": 1792989869.57,
+     "residual": -0.039,
+     "weight": 1.2
+    },
+    {
+     "station": "RHR",
+     "phase": "S",
+     "time": 1792989873.54,
+     "residual": -0.178,
+     "weight": 0.46
+    }
+   ],
+   "id": "MB20261026044423"
+  },
+  {
+   "origin": "2026-10-26T07:08:42.443Z",
+   "origin_epoch": 1792998522.4439769,
+   "lat": 33.27785,
+   "lon": -116.30993,
+   "depth": 11.75,
+   "ml": 0.52,
+   "n_ml": 12,
+   "rms": 0.279,
+   "err_h": 2.42,
+   "err_z": 3.05,
+   "gap": 263,
+   "n_p": 4,
+   "n_s": 8,
+   "stack": 6.63,
+   "type": "earthquake",
+   "quality": "C",
+   "quarry_km": null,
+   "local_time": "2026-10-26 00:08:42 PDT",
+   "trigger_stations": [
+    "BOR",
+    "CSH",
+    "MTG",
+    "PMD"
+   ],
+   "picks": [
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1792998537.11,
+     "residual": -0.173,
+     "weight": 0.53
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1792998538.4,
+     "residual": 0.218,
+     "weight": 0.25
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1792998538.96,
+     "residual": 0.75,
+     "weight": 0.28
+    },
+    {
+     "station": "MTG",
+     "phase": "P",
+     "time": 1792998528.19,
+     "residual": -0.228,
+     "weight": 0.51
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1792998532.78,
+     "residual": 0.001,
+     "weight": 0.51
+    },
+    {
+     "station": "BOR",
+     "phase": "P",
+     "time": 1792998525.1,
+     "residual": -0.001,
+     "weight": 0.74
+    },
+    {
+     "station": "BOR",
+     "phase": "S",
+     "time": 1792998527.04,
+     "residual": -0.001,
+     "weight": 0.53
+    },
+    {
+     "station": "PMD",
+     "phase": "P",
+     "time": 1792998529.87,
+     "residual": 0.183,
+     "weight": 0.61
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1792998534.98,
+     "residual": 0.006,
+     "weight": 0.6
+    },
+    {
+     "station": "DGR",
+     "phase": "S",
+     "time": 1792998544.67,
+     "residual": -0.032,
+     "weight": 0.25
+    },
+    {
+     "station": "PALA",
+     "phase": "P",
+     "time": 1792998534.51,
+     "residual": 0.618,
+     "weight": 0.52
+    },
+    {
+     "station": "RHR",
+     "phase": "S",
+     "time": 1792998545.47,
+     "residual": -0.019,
+     "weight": 0.23
+    }
+   ],
+   "id": "MB20261026070842"
+  },
+  {
+   "origin": "2026-10-26T07:10:01.183Z",
+   "origin_epoch": 1792998601.1834962,
+   "lat": 34.02657,
+   "lon": -117.20759,
+   "depth": 1.75,
+   "ml": 0.93,
+   "n_ml": 12,
+   "rms": 0.179,
+   "err_h": 8.87,
+   "err_z": 15.13,
+   "gap": 322,
+   "n_p": 5,
+   "n_s": 7,
+   "stack": 8.51,
+   "type": "earthquake",
+   "quality": "C",
+   "quarry_km": null,
+   "local_time": "2026-10-26 00:10:01 PDT",
+   "trigger_stations": [
+    "CSH",
+    "DGR",
+    "PMD"
+   ],
+   "picks": [
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1792998613.53,
+     "residual": -0.028,
+     "weight": 1.2
+    },
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1792998622.59,
+     "residual": -0.001,
+     "weight": 0.49
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1792998612.9,
+     "residual": -0.241,
+     "weight": 0.49
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1792998621.87,
+     "residual": -0.0,
+     "weight": 0.37
+    },
+    {
+     "station": "PLM",
+     "phase": "P",
+     "time": 1792998615.26,
+     "residual": 0.032,
+     "weight": 0.47
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1792998625.58,
+     "residual": 0.099,
+     "weight": 0.23
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1792998631.91,
+     "residual": -0.051,
+     "weight": 0.28
+    },
+    {
+     "station": "PMD",
+     "phase": "P",
+     "time": 1792998616.28,
+     "residual": 0.297,
+     "weight": 0.68
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1792998626.85,
+     "residual": 0.063,
+     "weight": 0.34
+    },
+    {
+     "station": "DGR",
+     "phase": "P",
+     "time": 1792998609.38,
+     "residual": 0.0,
+     "weight": 0.81
+    },
+    {
+     "station": "DGR",
+     "phase": "S",
+     "time": 1792998615.52,
+     "residual": 0.157,
+     "weight": 0.43
+    },
+    {
+     "station": "RHR",
+     "phase": "S",
+     "time": 1792998624.61,
+     "residual": -0.544,
+     "weight": 0.31
+    }
+   ],
+   "id": "MB20261026071001"
+  },
+  {
+   "origin": "2026-10-26T07:48:51.046Z",
+   "origin_epoch": 1793000931.0460048,
+   "lat": 33.41501,
+   "lon": -116.45549,
+   "depth": 13.0,
+   "ml": 0.99,
+   "n_ml": 12,
+   "rms": 0.199,
+   "err_h": 0.7,
+   "err_z": 2.36,
+   "gap": 152,
+   "n_p": 9,
+   "n_s": 10,
+   "stack": 13.18,
+   "type": "earthquake",
+   "quality": "A",
+   "quarry_km": null,
+   "local_time": "2026-10-26 00:48:51 PDT",
+   "trigger_stations": [
+    "ANG",
+    "BOR",
+    "CSH",
+    "DGR",
+    "DNR",
+    "IDY",
+    "MTG",
+    "PALA",
+    "PLM",
+    "PMD"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "P",
+     "time": 1793000935.97,
+     "residual": 0.21,
+     "weight": 1.18
+    },
+    {
+     "station": "DNR",
+     "phase": "S",
+     "time": 1793000939.65,
+     "residual": 0.449,
+     "weight": 0.54
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1793000936.4,
+     "residual": -0.189,
+     "weight": 1.2
+    },
+    {
+     "station": "IDY",
+     "phase": "S",
+     "time": 1793000944.38,
+     "residual": -0.335,
+     "weight": 0.3
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1793000937.39,
+     "residual": 0.068,
+     "weight": 1.2
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1793000941.93,
+     "residual": 0.026,
+     "weight": 0.41
+    },
+    {
+     "station": "PLM",
+     "phase": "P",
+     "time": 1793000938.08,
+     "residual": -0.003,
+     "weight": 0.75
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1793000943.22,
+     "residual": 0.001,
+     "weight": 0.36
+    },
+    {
+     "station": "MTG",
+     "phase": "P",
+     "time": 1793000936.68,
+     "residual": 0.0,
+     "weight": 1.2
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1793000940.73,
+     "residual": -0.063,
+     "weight": 0.56
+    },
+    {
+     "station": "BOR",
+     "phase": "P",
+     "time": 1793000934.7,
+     "residual": 0.054,
+     "weight": 0.92
+    },
+    {
+     "station": "BOR",
+     "phase": "S",
+     "time": 1793000937.27,
+     "residual": -0.004,
+     "weight": 0.48
+    },
+    {
+     "station": "PMD",
+     "phase": "P",
+     "time": 1793000936.11,
+     "residual": 0.021,
+     "weight": 1.2
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1793000939.59,
+     "residual": -0.18,
+     "weight": 0.6
+    },
+    {
+     "station": "DGR",
+     "phase": "P",
+     "time": 1793000940.89,
+     "residual": -0.003,
+     "weight": 0.65
+    },
+    {
+     "station": "DGR",
+     "phase": "S",
+     "time": 1793000947.55,
+     "residual": -0.532,
+     "weight": 0.4
+    },
+    {
+     "station": "PALA",
+     "phase": "P",
+     "time": 1793000940.36,
+     "residual": 0.129,
+     "weight": 1.2
+    },
+    {
+     "station": "PALA",
+     "phase": "S",
+     "time": 1793000947.38,
+     "residual": 0.444,
+     "weight": 0.35
+    },
+    {
+     "station": "RHR",
+     "phase": "S",
+     "time": 1793000950.45,
+     "residual": -0.378,
+     "weight": 0.59
+    }
+   ],
+   "id": "MB20261026074851"
+  },
+  {
+   "origin": "2026-10-26T09:33:56.456Z",
+   "origin_epoch": 1793007236.4564402,
+   "lat": 33.50719,
+   "lon": -116.43662,
+   "depth": 5.5,
+   "ml": 0.53,
+   "n_ml": 12,
+   "rms": 0.226,
+   "err_h": 1.17,
+   "err_z": 7.07,
+   "gap": 227,
+   "n_p": 6,
+   "n_s": 6,
+   "stack": 8.1,
+   "type": "earthquake",
+   "quality": "A",
+   "quarry_km": null,
+   "local_time": "2026-10-26 02:33:56 PDT",
+   "trigger_stations": [
+    "CSH",
+    "DNR",
+    "PMD"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "P",
+     "time": 1793007240.22,
+     "residual": 0.003,
+     "weight": 1.2
+    },
+    {
+     "station": "DNR",
+     "phase": "S",
+     "time": 1793007243.03,
+     "residual": 0.067,
+     "weight": 0.45
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1793007240.34,
+     "residual": -0.267,
+     "weight": 0.93
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1793007242.58,
+     "residual": -0.028,
+     "weight": 0.51
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1793007246.72,
+     "residual": -0.379,
+     "weight": 0.35
+    },
+    {
+     "station": "PLM",
+     "phase": "P",
+     "time": 1793007244.13,
+     "residual": 0.046,
+     "weight": 0.49
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1793007249.27,
+     "residual": -0.381,
+     "weight": 0.28
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1793007248.39,
+     "residual": -0.081,
+     "weight": 0.6
+    },
+    {
+     "station": "BOR",
+     "phase": "S",
+     "time": 1793007244.72,
+     "residual": 0.027,
+     "weight": 0.31
+    },
+    {
+     "station": "PMD",
+     "phase": "P",
+     "time": 1793007239.79,
+     "residual": 0.162,
+     "weight": 0.64
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1793007241.94,
+     "residual": -0.003,
+     "weight": 0.6
+    },
+    {
+     "station": "PALA",
+     "phase": "P",
+     "time": 1793007246.53,
+     "residual": 0.479,
+     "weight": 0.8
+    }
+   ],
+   "id": "MB20261026093356"
+  },
+  {
+   "origin": "2026-10-26T09:59:23.144Z",
+   "origin_epoch": 1793008763.1449943,
+   "lat": 33.45548,
+   "lon": -116.67115,
+   "depth": 5.5,
+   "ml": 1.0,
+   "n_ml": 12,
+   "rms": 0.13,
+   "err_h": 0.34,
+   "err_z": 1.55,
+   "gap": 80,
+   "n_p": 9,
+   "n_s": 9,
+   "stack": 14.05,
+   "type": "earthquake",
+   "quality": "A",
+   "quarry_km": null,
+   "local_time": "2026-10-26 02:59:23 PDT",
+   "trigger_stations": [
+    "ANG",
+    "BOR",
+    "CSH",
+    "DGR",
+    "DNR",
+    "IDY",
+    "MTG",
+    "PALA",
+    "PLM",
+    "PMD",
+    "RHR"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "P",
+     "time": 1793008765.95,
+     "residual": 0.035,
+     "weight": 1.19
+    },
+    {
+     "station": "DNR",
+     "phase": "S",
+     "time": 1793008767.92,
+     "residual": -0.018,
+     "weight": 0.6
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1793008767.34,
+     "residual": -0.102,
+     "weight": 1.2
+    },
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1793008770.26,
+     "residual": -0.319,
+     "weight": 0.6
+    },
+    {
+     "station": "IDY",
+     "phase": "S",
+     "time": 1793008773.43,
+     "residual": -0.026,
+     "weight": 0.44
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1793008766.12,
+     "residual": 0.107,
+     "weight": 1.2
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1793008768.1,
+     "residual": -0.006,
+     "weight": 0.4
+    },
+    {
+     "station": "PLM",
+     "phase": "P",
+     "time": 1793008767.29,
+     "residual": 0.006,
+     "weight": 0.64
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1793008770.18,
+     "residual": -0.125,
+     "weight": 0.6
+    },
+    {
+     "station": "MTG",
+     "phase": "P",
+     "time": 1793008768.38,
+     "residual": 0.011,
+     "weight": 1.05
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1793008771.94,
+     "residual": -0.242,
+     "weight": 0.54
+    },
+    {
+     "station": "BOR",
+     "phase": "P",
+     "time": 1793008768.68,
+     "residual": 0.011,
+     "weight": 1.04
+    },
+    {
+     "station": "BOR",
+     "phase": "S",
+     "time": 1793008772.34,
+     "residual": -0.361,
+     "weight": 0.27
+    },
+    {
+     "station": "PMD",
+     "phase": "P",
+     "time": 1793008769.22,
+     "residual": 0.039,
+     "weight": 1.2
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1793008773.38,
+     "residual": -0.207,
+     "weight": 0.58
+    },
+    {
+     "station": "DGR",
+     "phase": "P",
+     "time": 1793008769.98,
+     "residual": 0.18,
+     "weight": 1.2
+    },
+    {
+     "station": "RHR",
+     "phase": "P",
+     "time": 1793008771.68,
+     "residual": 0.026,
+     "weight": 0.6
+    },
+    {
+     "station": "RHR",
+     "phase": "S",
+     "time": 1793008777.89,
+     "residual": 0.024,
+     "weight": 0.49
+    }
+   ],
+   "id": "MB20261026095923"
+  },
+  {
+   "origin": "2026-10-26T10:44:24.066Z",
+   "origin_epoch": 1793011464.0666997,
+   "lat": 33.18342,
+   "lon": -116.0781,
+   "depth": 0.0,
+   "ml": 1.41,
+   "n_ml": 12,
+   "rms": 0.229,
+   "err_h": 2.65,
+   "err_z": 6.87,
+   "gap": 320,
+   "n_p": 6,
+   "n_s": 7,
+   "stack": 10.19,
+   "type": "earthquake",
+   "quality": "B",
+   "quarry_km": null,
+   "local_time": "2026-10-26 03:44:24 PDT",
+   "trigger_stations": [
+    "ANG",
+    "BOR",
+    "CSH",
+    "DNR",
+    "MTG",
+    "PLM",
+    "PMD"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "P",
+     "time": 1793011475.66,
+     "residual": -0.191,
+     "weight": 0.99
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1793011476.91,
+     "residual": 0.427,
+     "weight": 0.48
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1793011477.54,
+     "residual": 0.165,
+     "weight": 0.5
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1793011487.22,
+     "residual": 0.129,
+     "weight": 0.29
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1793011486.83,
+     "residual": -0.1,
+     "weight": 0.34
+    },
+    {
+     "station": "BOR",
+     "phase": "S",
+     "time": 1793011474.43,
+     "residual": -0.041,
+     "weight": 0.26
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1793011481.51,
+     "residual": -0.44,
+     "weight": 0.27
+    },
+    {
+     "station": "DGR",
+     "phase": "P",
+     "time": 1793011481.36,
+     "residual": 0.206,
+     "weight": 0.56
+    },
+    {
+     "station": "DGR",
+     "phase": "S",
+     "time": 1793011493.64,
+     "residual": 0.013,
+     "weight": 0.24
+    },
+    {
+     "station": "PALA",
+     "phase": "P",
+     "time": 1793011479.64,
+     "residual": -0.003,
+     "weight": 0.72
+    },
+    {
+     "station": "PALA",
+     "phase": "S",
+     "time": 1793011491.53,
+     "residual": 0.516,
+     "weight": 0.28
+    },
+    {
+     "station": "RHR",
+     "phase": "P",
+     "time": 1793011481.35,
+     "residual": -0.002,
+     "weight": 0.53
+    },
+    {
+     "station": "RHR",
+     "phase": "S",
+     "time": 1793011493.97,
+     "residual": 0.0,
+     "weight": 0.24
+    }
+   ],
+   "id": "MB20261026104424"
+  },
+  {
+   "origin": "2026-10-26T10:50:10.700Z",
+   "origin_epoch": 1793011810.7003996,
+   "lat": 33.54991,
+   "lon": -116.99463,
+   "depth": 9.0,
+   "ml": 0.31,
+   "n_ml": 12,
+   "rms": 0.189,
+   "err_h": 1.11,
+   "err_z": 4.45,
+   "gap": 162,
+   "n_p": 4,
+   "n_s": 7,
+   "stack": 5.9,
+   "type": "earthquake",
+   "quality": "C",
+   "quarry_km": null,
+   "local_time": "2026-10-26 03:50:10 PDT",
+   "trigger_stations": [
+    "ANG",
+    "DGR",
+    "PALA",
+    "PLM"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "S",
+     "time": 1793011821.05,
+     "residual": -0.249,
+     "weight": 0.23
+    },
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1793011822.68,
+     "residual": 0.001,
+     "weight": 0.27
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1793011814.36,
+     "residual": 0.017,
+     "weight": 0.48
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1793011816.96,
+     "residual": -0.042,
+     "weight": 0.34
+    },
+    {
+     "station": "PLM",
+     "phase": "P",
+     "time": 1793011815.37,
+     "residual": -0.159,
+     "weight": 0.54
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1793011818.7,
+     "residual": -0.354,
+     "weight": 0.3
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1793011826.31,
+     "residual": 0.49,
+     "weight": 0.26
+    },
+    {
+     "station": "DGR",
+     "phase": "P",
+     "time": 1793011813.3,
+     "residual": 0.005,
+     "weight": 1.2
+    },
+    {
+     "station": "DGR",
+     "phase": "S",
+     "time": 1793011815.13,
+     "residual": -0.059,
+     "weight": 0.4
+    },
+    {
+     "station": "PALA",
+     "phase": "P",
+     "time": 1793011814.28,
+     "residual": 0.0,
+     "weight": 0.82
+    },
+    {
+     "station": "PALA",
+     "phase": "S",
+     "time": 1793011817.27,
+     "residual": 0.377,
+     "weight": 0.39
+    }
+   ],
+   "id": "MB20261026105010"
+  },
+  {
+   "origin": "2026-10-26T11:07:42.902Z",
+   "origin_epoch": 1793012862.9021208,
+   "lat": 33.93664,
+   "lon": -116.87871,
+   "depth": 7.0,
+   "ml": 0.75,
+   "n_ml": 12,
+   "rms": 0.242,
+   "err_h": 2.26,
+   "err_z": 21.63,
+   "gap": 300,
+   "n_p": 5,
+   "n_s": 9,
+   "stack": 7.9,
+   "type": "earthquake",
+   "quality": "B",
+   "quarry_km": null,
+   "local_time": "2026-10-26 04:07:42 PDT",
+   "trigger_stations": [
+    "CSH",
+    "DGR",
+    "MTG",
+    "PLM",
+    "PMD"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "S",
+     "time": 1793012877.73,
+     "residual": 0.632,
+     "weight": 0.24
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1793012870.34,
+     "residual": 0.013,
+     "weight": 0.68
+    },
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1793012875.44,
+     "residual": -0.307,
+     "weight": 0.57
+    },
+    {
+     "station": "IDY",
+     "phase": "S",
+     "time": 1793012871.43,
+     "residual": 0.008,
+     "weight": 0.45
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1793012877.49,
+     "residual": 0.054,
+     "weight": 0.4
+    },
+    {
+     "station": "PLM",
+     "phase": "P",
+     "time": 1793012873.97,
+     "residual": -0.023,
+     "weight": 0.74
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1793012881.93,
+     "residual": -0.16,
+     "weight": 0.28
+    },
+    {
+     "station": "MTG",
+     "phase": "P",
+     "time": 1793012877.57,
+     "residual": 0.524,
+     "weight": 0.61
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1793012887.36,
+     "residual": -0.01,
+     "weight": 0.31
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1793012879.34,
+     "residual": -0.015,
+     "weight": 0.28
+    },
+    {
+     "station": "DGR",
+     "phase": "P",
+     "time": 1793012868.92,
+     "residual": -0.008,
+     "weight": 1.2
+    },
+    {
+     "station": "DGR",
+     "phase": "S",
+     "time": 1793012873.04,
+     "residual": -0.286,
+     "weight": 0.37
+    },
+    {
+     "station": "PALA",
+     "phase": "P",
+     "time": 1793012873.56,
+     "residual": 0.143,
+     "weight": 0.69
+    },
+    {
+     "station": "PALA",
+     "phase": "S",
+     "time": 1793012881.51,
+     "residual": 0.416,
+     "weight": 0.27
+    }
+   ],
+   "id": "MB20261026110742"
+  },
+  {
+   "origin": "2026-10-26T11:11:30.208Z",
+   "origin_epoch": 1793013090.2082555,
+   "lat": 33.43299,
+   "lon": -116.46897,
+   "depth": 13.0,
+   "ml": 0.32,
+   "n_ml": 12,
+   "rms": 0.275,
+   "err_h": 1.24,
+   "err_z": 4.32,
+   "gap": 193,
+   "n_p": 5,
+   "n_s": 9,
+   "stack": 9.38,
+   "type": "earthquake",
+   "quality": "B",
+   "quarry_km": null,
+   "local_time": "2026-10-26 04:11:30 PDT",
+   "trigger_stations": [
+    "BOR",
+    "CSH",
+    "MTG",
+    "PLM",
+    "PMD"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "P",
+     "time": 1793013095.03,
+     "residual": 0.436,
+     "weight": 0.99
+    },
+    {
+     "station": "DNR",
+     "phase": "S",
+     "time": 1793013098.57,
+     "residual": 0.775,
+     "weight": 0.3
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1793013095.44,
+     "residual": 0.037,
+     "weight": 0.86
+    },
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1793013099.11,
+     "residual": -0.086,
+     "weight": 0.6
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1793013100.61,
+     "residual": -0.0,
+     "weight": 0.48
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1793013102.2,
+     "residual": 0.034,
+     "weight": 0.38
+    },
+    {
+     "station": "MTG",
+     "phase": "P",
+     "time": 1793013095.99,
+     "residual": 0.006,
+     "weight": 0.57
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1793013100.2,
+     "residual": 0.0,
+     "weight": 0.31
+    },
+    {
+     "station": "BOR",
+     "phase": "S",
+     "time": 1793013096.64,
+     "residual": -0.315,
+     "weight": 0.58
+    },
+    {
+     "station": "PMD",
+     "phase": "P",
+     "time": 1793013095.22,
+     "residual": 0.194,
+     "weight": 0.57
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1793013098.49,
+     "residual": -0.052,
+     "weight": 0.48
+    },
+    {
+     "station": "DGR",
+     "phase": "P",
+     "time": 1793013099.59,
+     "residual": -0.151,
+     "weight": 0.49
+    },
+    {
+     "station": "DGR",
+     "phase": "S",
+     "time": 1793013106.5,
+     "residual": -0.199,
+     "weight": 0.31
+    },
+    {
+     "station": "RHR",
+     "phase": "S",
+     "time": 1793013109.27,
+     "residual": -0.507,
+     "weight": 0.25
+    }
+   ],
+   "id": "MB20261026111130"
+  },
+  {
+   "origin": "2026-10-26T11:47:52.407Z",
+   "origin_epoch": 1793015272.4077995,
+   "lat": 33.45362,
+   "lon": -116.6658,
+   "depth": 5.5,
+   "ml": 1.44,
+   "n_ml": 12,
+   "rms": 0.121,
+   "err_h": 0.28,
+   "err_z": 1.49,
+   "gap": 81,
+   "n_p": 9,
+   "n_s": 10,
+   "stack": 16.15,
+   "type": "earthquake",
+   "quality": "A",
+   "quarry_km": null,
+   "local_time": "2026-10-26 04:47:52 PDT",
+   "trigger_stations": [
+    "ANG",
+    "BOR",
+    "CSH",
+    "DGR",
+    "DNR",
+    "IDY",
+    "MTG",
+    "PALA",
+    "PLM",
+    "PMD",
+    "RHR"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "P",
+     "time": 1793015275.17,
+     "residual": -0.018,
+     "weight": 1.2
+    },
+    {
+     "station": "DNR",
+     "phase": "S",
+     "time": 1793015277.39,
+     "residual": 0.172,
+     "weight": 0.42
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1793015276.58,
+     "residual": -0.132,
+     "weight": 1.2
+    },
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1793015279.57,
+     "residual": -0.284,
+     "weight": 0.6
+    },
+    {
+     "station": "IDY",
+     "phase": "S",
+     "time": 1793015282.66,
+     "residual": -0.134,
+     "weight": 0.56
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1793015275.35,
+     "residual": -0.011,
+     "weight": 1.2
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1793015277.38,
+     "residual": -0.137,
+     "weight": 0.43
+    },
+    {
+     "station": "PLM",
+     "phase": "P",
+     "time": 1793015276.54,
+     "residual": -0.056,
+     "weight": 1.2
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1793015279.45,
+     "residual": -0.203,
+     "weight": 0.6
+    },
+    {
+     "station": "MTG",
+     "phase": "P",
+     "time": 1793015277.58,
+     "residual": -0.014,
+     "weight": 1.2
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1793015281.22,
+     "residual": -0.159,
+     "weight": 0.54
+    },
+    {
+     "station": "BOR",
+     "phase": "P",
+     "time": 1793015277.98,
+     "residual": 0.129,
+     "weight": 1.2
+    },
+    {
+     "station": "BOR",
+     "phase": "S",
+     "time": 1793015281.64,
+     "residual": -0.184,
+     "weight": 0.39
+    },
+    {
+     "station": "PMD",
+     "phase": "P",
+     "time": 1793015278.49,
+     "residual": 0.087,
+     "weight": 1.2
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1793015282.6,
+     "residual": -0.179,
+     "weight": 0.6
+    },
+    {
+     "station": "DGR",
+     "phase": "P",
+     "time": 1793015279.22,
+     "residual": 0.074,
+     "weight": 1.2
+    },
+    {
+     "station": "DGR",
+     "phase": "S",
+     "time": 1793015284.16,
+     "residual": 0.095,
+     "weight": 0.23
+    },
+    {
+     "station": "RHR",
+     "phase": "P",
+     "time": 1793015281.08,
+     "residual": 0.101,
+     "weight": 0.67
+    },
+    {
+     "station": "RHR",
+     "phase": "S",
+     "time": 1793015287.15,
+     "residual": -0.085,
+     "weight": 0.57
+    }
+   ],
+   "id": "MB20261026114752"
+  },
+  {
+   "origin": "2026-10-26T12:22:29.658Z",
+   "origin_epoch": 1793017349.6581454,
+   "lat": 33.45548,
+   "lon": -116.66576,
+   "depth": 7.25,
+   "ml": 0.07,
+   "n_ml": 12,
+   "rms": 0.094,
+   "err_h": 0.88,
+   "err_z": 5.52,
+   "gap": 241,
+   "n_p": 4,
+   "n_s": 5,
+   "stack": 6.2,
+   "type": "earthquake",
+   "quality": "C",
+   "quarry_km": null,
+   "local_time": "2026-10-26 05:22:29 PDT",
+   "trigger_stations": [
+    "ANG",
+    "CSH",
+    "IDY",
+    "PLM",
+    "PMD"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "P",
+     "time": 1793017352.52,
+     "residual": 0.056,
+     "weight": 0.47
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1793017353.96,
+     "residual": 0.01,
+     "weight": 0.76
+    },
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1793017356.96,
+     "residual": -0.124,
+     "weight": 0.55
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1793017352.74,
+     "residual": 0.095,
+     "weight": 1.11
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1793017354.75,
+     "residual": -0.075,
+     "weight": 0.33
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1793017356.9,
+     "residual": -0.069,
+     "weight": 0.52
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1793017358.69,
+     "residual": -0.018,
+     "weight": 0.3
+    },
+    {
+     "station": "PMD",
+     "phase": "P",
+     "time": 1793017355.85,
+     "residual": 0.208,
+     "weight": 0.49
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1793017360.01,
+     "residual": 0.0,
+     "weight": 0.6
+    }
+   ],
+   "id": "MB20261026122229"
+  },
+  {
+   "origin": "2026-10-26T13:07:34.326Z",
+   "origin_epoch": 1793020054.326214,
+   "lat": 33.45535,
+   "lon": -116.66608,
+   "depth": 7.6,
+   "ml": 0.48,
+   "n_ml": 12,
+   "rms": 0.12,
+   "err_h": 0.47,
+   "err_z": 2.57,
+   "gap": 159,
+   "n_p": 5,
+   "n_s": 9,
+   "stack": 10.42,
+   "type": "earthquake",
+   "quality": "B",
+   "quarry_km": null,
+   "local_time": "2026-10-26 06:07:34 PDT",
+   "trigger_stations": [
+    "ANG",
+    "CSH",
+    "MTG",
+    "PALA",
+    "PLM",
+    "PMD"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "P",
+     "time": 1793020057.23,
+     "residual": 0.075,
+     "weight": 0.52
+    },
+    {
+     "station": "DNR",
+     "phase": "S",
+     "time": 1793020059.41,
+     "residual": 0.19,
+     "weight": 0.42
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1793020058.63,
+     "residual": -0.0,
+     "weight": 0.99
+    },
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1793020061.53,
+     "residual": -0.242,
+     "weight": 0.6
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1793020057.4,
+     "residual": 0.074,
+     "weight": 0.75
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1793020059.4,
+     "residual": -0.117,
+     "weight": 0.39
+    },
+    {
+     "station": "PLM",
+     "phase": "P",
+     "time": 1793020058.59,
+     "residual": 0.034,
+     "weight": 0.47
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1793020061.49,
+     "residual": -0.154,
+     "weight": 0.57
+    },
+    {
+     "station": "MTG",
+     "phase": "P",
+     "time": 1793020059.68,
+     "residual": 0.119,
+     "weight": 0.79
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1793020063.26,
+     "residual": -0.123,
+     "weight": 0.43
+    },
+    {
+     "station": "BOR",
+     "phase": "S",
+     "time": 1793020063.82,
+     "residual": 0.008,
+     "weight": 0.3
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1793020064.67,
+     "residual": -0.024,
+     "weight": 0.57
+    },
+    {
+     "station": "DGR",
+     "phase": "S",
+     "time": 1793020066.17,
+     "residual": 0.201,
+     "weight": 0.23
+    },
+    {
+     "station": "RHR",
+     "phase": "S",
+     "time": 1793020069.23,
+     "residual": 0.049,
+     "weight": 0.26
+    }
+   ],
+   "id": "MB20261026130734"
+  },
+  {
+   "origin": "2026-10-26T13:15:25.859Z",
+   "origin_epoch": 1793020525.8598242,
+   "lat": 33.26913,
+   "lon": -116.39216,
+   "depth": 8.16,
+   "ml": 1.11,
+   "n_ml": 12,
+   "rms": 0.178,
+   "err_h": 0.96,
+   "err_z": 1.22,
+   "gap": 250,
+   "n_p": 8,
+   "n_s": 11,
+   "stack": 12.77,
+   "type": "earthquake",
+   "quality": "A",
+   "quarry_km": null,
+   "local_time": "2026-10-26 06:15:25 PDT",
+   "trigger_stations": [
+    "ANG",
+    "BOR",
+    "CSH",
+    "DGR",
+    "MTG",
+    "PALA",
+    "PLM",
+    "PMD",
+    "RHR"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "S",
+     "time": 1793020538.24,
+     "residual": 0.177,
+     "weight": 0.24
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1793020533.86,
+     "residual": -0.066,
+     "weight": 1.2
+    },
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1793020539.46,
+     "residual": -0.355,
+     "weight": 0.51
+    },
+    {
+     "station": "IDY",
+     "phase": "S",
+     "time": 1793020543.8,
+     "residual": -0.173,
+     "weight": 0.29
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1793020534.11,
+     "residual": 0.166,
+     "weight": 0.85
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1793020539.91,
+     "residual": 0.064,
+     "weight": 0.43
+    },
+    {
+     "station": "PLM",
+     "phase": "P",
+     "time": 1793020533.78,
+     "residual": 0.024,
+     "weight": 1.2
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1793020539.55,
+     "residual": 0.031,
+     "weight": 0.6
+    },
+    {
+     "station": "MTG",
+     "phase": "P",
+     "time": 1793020530.35,
+     "residual": -0.186,
+     "weight": 1.2
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1793020533.72,
+     "residual": -0.229,
+     "weight": 0.42
+    },
+    {
+     "station": "BOR",
+     "phase": "P",
+     "time": 1793020527.39,
+     "residual": 0.006,
+     "weight": 1.2
+    },
+    {
+     "station": "BOR",
+     "phase": "S",
+     "time": 1793020528.58,
+     "residual": 0.083,
+     "weight": 0.32
+    },
+    {
+     "station": "PMD",
+     "phase": "P",
+     "time": 1793020533.14,
+     "residual": 0.034,
+     "weight": 1.2
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1793020538.39,
+     "residual": -0.006,
+     "weight": 0.4
+    },
+    {
+     "station": "DGR",
+     "phase": "S",
+     "time": 1793020546.4,
+     "residual": -0.079,
+     "weight": 0.36
+    },
+    {
+     "station": "PALA",
+     "phase": "P",
+     "time": 1793020536.43,
+     "residual": 0.32,
+     "weight": 1.15
+    },
+    {
+     "station": "PALA",
+     "phase": "S",
+     "time": 1793020544.07,
+     "residual": 0.477,
+     "weight": 0.31
+    },
+    {
+     "station": "RHR",
+     "phase": "P",
+     "time": 1793020537.83,
+     "residual": -0.11,
+     "weight": 0.69
+    },
+    {
+     "station": "RHR",
+     "phase": "S",
+     "time": 1793020546.45,
+     "residual": -0.308,
+     "weight": 0.36
+    }
+   ],
+   "id": "MB20261026131525"
+  },
+  {
+   "origin": "2026-10-26T13:17:18.620Z",
+   "origin_epoch": 1793020638.6203282,
+   "lat": 34.05805,
+   "lon": -117.45559,
+   "depth": 0.0,
+   "ml": 1.69,
+   "n_ml": 12,
+   "rms": 0.224,
+   "err_h": 9.05,
+   "err_z": 31.4,
+   "gap": 311,
+   "n_p": 11,
+   "n_s": 10,
+   "stack": 13.3,
+   "type": "earthquake",
+   "quality": "C",
+   "quarry_km": null,
+   "local_time": "2026-10-26 06:17:18 PDT",
+   "trigger_stations": [
+    "ANG",
+    "BOR",
+    "CSH",
+    "DGR",
+    "DNR",
+    "IDY",
+    "MTG",
+    "PALA",
+    "PLM",
+    "PMD",
+    "RHR"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "P",
+     "time": 1793020654.96,
+     "residual": 0.209,
+     "weight": 0.54
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1793020654.24,
+     "residual": -0.269,
+     "weight": 1.2
+    },
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1793020665.78,
+     "residual": -0.328,
+     "weight": 0.33
+    },
+    {
+     "station": "IDY",
+     "phase": "P",
+     "time": 1793020652.11,
+     "residual": 0.012,
+     "weight": 0.48
+    },
+    {
+     "station": "IDY",
+     "phase": "S",
+     "time": 1793020661.92,
+     "residual": -0.018,
+     "weight": 0.32
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1793020653.33,
+     "residual": -0.118,
+     "weight": 1.2
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1793020663.88,
+     "residual": -0.392,
+     "weight": 0.49
+    },
+    {
+     "station": "PLM",
+     "phase": "P",
+     "time": 1793020655.04,
+     "residual": -0.054,
+     "weight": 1.2
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1793020667.22,
+     "residual": 0.101,
+     "weight": 0.48
+    },
+    {
+     "station": "MTG",
+     "phase": "P",
+     "time": 1793020659.07,
+     "residual": 0.005,
+     "weight": 1.09
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1793020673.81,
+     "residual": -0.18,
+     "weight": 0.38
+    },
+    {
+     "station": "BOR",
+     "phase": "P",
+     "time": 1793020660.66,
+     "residual": 0.33,
+     "weight": 0.69
+    },
+    {
+     "station": "BOR",
+     "phase": "S",
+     "time": 1793020676.22,
+     "residual": 0.043,
+     "weight": 0.31
+    },
+    {
+     "station": "PMD",
+     "phase": "P",
+     "time": 1793020657.1,
+     "residual": 0.009,
+     "weight": 1.2
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1793020670.58,
+     "residual": 0.006,
+     "weight": 0.52
+    },
+    {
+     "station": "DGR",
+     "phase": "P",
+     "time": 1793020649.34,
+     "residual": -0.12,
+     "weight": 1.2
+    },
+    {
+     "station": "DGR",
+     "phase": "S",
+     "time": 1793020657.16,
+     "residual": -0.213,
+     "weight": 0.41
+    },
+    {
+     "station": "PALA",
+     "phase": "P",
+     "time": 1793020653.43,
+     "residual": 0.38,
+     "weight": 1.2
+    },
+    {
+     "station": "PALA",
+     "phase": "S",
+     "time": 1793020664.38,
+     "residual": 0.796,
+     "weight": 0.34
+    },
+    {
+     "station": "RHR",
+     "phase": "P",
+     "time": 1793020653.77,
+     "residual": -0.018,
+     "weight": 1.0
+    },
+    {
+     "station": "RHR",
+     "phase": "S",
+     "time": 1793020664.86,
+     "residual": 0.0,
+     "weight": 0.6
+    }
+   ],
+   "id": "MB20261026131718"
+  },
+  {
+   "origin": "2026-10-26T13:30:19.163Z",
+   "origin_epoch": 1793021419.1632288,
+   "lat": 33.11597,
+   "lon": -116.48514,
+   "depth": 3.75,
+   "ml": 0.92,
+   "n_ml": 12,
+   "rms": 0.207,
+   "err_h": 1.96,
+   "err_z": 1.12,
+   "gap": 281,
+   "n_p": 6,
+   "n_s": 8,
+   "stack": 10.03,
+   "type": "earthquake",
+   "quality": "A",
+   "quarry_km": null,
+   "local_time": "2026-10-26 06:30:19 PDT",
+   "trigger_stations": [
+    "ANG",
+    "BOR",
+    "CSH",
+    "DNR",
+    "IDY",
+    "MTG",
+    "PLM"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "P",
+     "time": 1793021428.83,
+     "residual": 0.555,
+     "weight": 0.49
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1793021429.58,
+     "residual": 0.013,
+     "weight": 0.83
+    },
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1793021437.24,
+     "residual": 0.078,
+     "weight": 0.29
+    },
+    {
+     "station": "PLM",
+     "phase": "P",
+     "time": 1793021426.99,
+     "residual": -0.086,
+     "weight": 0.72
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1793021432.86,
+     "residual": 0.008,
+     "weight": 0.33
+    },
+    {
+     "station": "MTG",
+     "phase": "P",
+     "time": 1793021422.64,
+     "residual": -0.003,
+     "weight": 1.2
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1793021425.19,
+     "residual": 0.007,
+     "weight": 0.6
+    },
+    {
+     "station": "BOR",
+     "phase": "P",
+     "time": 1793021422.5,
+     "residual": -0.063,
+     "weight": 0.68
+    },
+    {
+     "station": "BOR",
+     "phase": "S",
+     "time": 1793021425.02,
+     "residual": -0.025,
+     "weight": 0.36
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1793021436.79,
+     "residual": -0.047,
+     "weight": 0.27
+    },
+    {
+     "station": "DGR",
+     "phase": "P",
+     "time": 1793021432.21,
+     "residual": 0.103,
+     "weight": 0.46
+    },
+    {
+     "station": "DGR",
+     "phase": "S",
+     "time": 1793021441.44,
+     "residual": -0.115,
+     "weight": 0.45
+    },
+    {
+     "station": "PALA",
+     "phase": "S",
+     "time": 1793021436.68,
+     "residual": 0.003,
+     "weight": 0.27
+    },
+    {
+     "station": "RHR",
+     "phase": "S",
+     "time": 1793021438.1,
+     "residual": -0.622,
+     "weight": 0.36
+    }
+   ],
+   "id": "MB20261026133019"
+  },
+  {
+   "origin": "2026-10-26T14:55:32.945Z",
+   "origin_epoch": 1793026532.9457507,
+   "lat": 33.97036,
+   "lon": -116.80054,
+   "depth": 5.25,
+   "ml": 1.36,
+   "n_ml": 12,
+   "rms": 0.225,
+   "err_h": 4.5,
+   "err_z": 7.78,
+   "gap": 284,
+   "n_p": 7,
+   "n_s": 10,
+   "stack": 11.99,
+   "type": "earthquake",
+   "quality": "B",
+   "quarry_km": null,
+   "local_time": "2026-10-26 07:55:32 PDT",
+   "trigger_stations": [
+    "CSH",
+    "DGR",
+    "IDY"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "S",
+     "time": 1793026547.81,
+     "residual": 0.518,
+     "weight": 0.3
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1793026540.2,
+     "residual": -0.052,
+     "weight": 1.2
+    },
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1793026545.58,
+     "residual": -0.006,
+     "weight": 0.48
+    },
+    {
+     "station": "IDY",
+     "phase": "S",
+     "time": 1793026542.09,
+     "residual": 0.575,
+     "weight": 0.3
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1793026541.83,
+     "residual": -0.061,
+     "weight": 0.6
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1793026548.4,
+     "residual": -0.021,
+     "weight": 0.35
+    },
+    {
+     "station": "PLM",
+     "phase": "P",
+     "time": 1793026544.46,
+     "residual": -0.226,
+     "weight": 0.68
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1793026553.89,
+     "residual": 0.633,
+     "weight": 0.24
+    },
+    {
+     "station": "MTG",
+     "phase": "P",
+     "time": 1793026547.48,
+     "residual": 0.029,
+     "weight": 1.07
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1793026558.41,
+     "residual": 0.37,
+     "weight": 0.4
+    },
+    {
+     "station": "BOR",
+     "phase": "P",
+     "time": 1793026547.3,
+     "residual": 0.182,
+     "weight": 0.56
+    },
+    {
+     "station": "BOR",
+     "phase": "S",
+     "time": 1793026557.38,
+     "residual": -0.084,
+     "weight": 0.39
+    },
+    {
+     "station": "PMD",
+     "phase": "P",
+     "time": 1793026541.98,
+     "residual": 0.036,
+     "weight": 0.86
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1793026548.35,
+     "residual": -0.163,
+     "weight": 0.53
+    },
+    {
+     "station": "DGR",
+     "phase": "P",
+     "time": 1793026540.01,
+     "residual": 0.0,
+     "weight": 1.01
+    },
+    {
+     "station": "DGR",
+     "phase": "S",
+     "time": 1793026544.97,
+     "residual": -0.197,
+     "weight": 0.6
+    },
+    {
+     "station": "PALA",
+     "phase": "S",
+     "time": 1793026553.1,
+     "residual": 0.397,
+     "weight": 0.49
+    }
+   ],
+   "id": "MB20261026145532"
+  },
+  {
+   "origin": "2026-10-26T15:41:44.830Z",
+   "origin_epoch": 1793029304.830606,
+   "lat": 33.54226,
+   "lon": -116.7057,
+   "depth": 6.71,
+   "ml": 1.97,
+   "n_ml": 12,
+   "rms": 0.15,
+   "err_h": 0.36,
+   "err_z": 1.18,
+   "gap": 70,
+   "n_p": 11,
+   "n_s": 10,
+   "stack": 16.22,
+   "type": "earthquake",
+   "quality": "A",
+   "quarry_km": null,
+   "local_time": "2026-10-26 08:41:44 PDT",
+   "trigger_stations": [
+    "ANG",
+    "BOR",
+    "CSH",
+    "DGR",
+    "DNR",
+    "IDY",
+    "MTG",
+    "PALA",
+    "PLM",
+    "PMD",
+    "RHR"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "P",
+     "time": 1793029306.96,
+     "residual": 0.116,
+     "weight": 1.2
+    },
+    {
+     "station": "DNR",
+     "phase": "S",
+     "time": 1793029308.41,
+     "residual": 0.097,
+     "weight": 0.51
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1793029308.01,
+     "residual": -0.047,
+     "weight": 1.2
+    },
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1793029310.19,
+     "residual": -0.223,
+     "weight": 0.6
+    },
+    {
+     "station": "IDY",
+     "phase": "P",
+     "time": 1793029309.24,
+     "residual": 0.01,
+     "weight": 0.98
+    },
+    {
+     "station": "IDY",
+     "phase": "S",
+     "time": 1793029312.29,
+     "residual": -0.152,
+     "weight": 0.6
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1793029307.24,
+     "residual": 0.019,
+     "weight": 1.2
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1793029308.84,
+     "residual": -0.125,
+     "weight": 0.6
+    },
+    {
+     "station": "PLM",
+     "phase": "P",
+     "time": 1793029309.62,
+     "residual": -0.066,
+     "weight": 1.05
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1793029313.01,
+     "residual": -0.22,
+     "weight": 0.5
+    },
+    {
+     "station": "MTG",
+     "phase": "P",
+     "time": 1793029311.7,
+     "residual": 0.063,
+     "weight": 1.2
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1793029316.41,
+     "residual": -0.196,
+     "weight": 0.59
+    },
+    {
+     "station": "BOR",
+     "phase": "P",
+     "time": 1793029311.9,
+     "residual": 0.095,
+     "weight": 0.97
+    },
+    {
+     "station": "BOR",
+     "phase": "S",
+     "time": 1793029316.73,
+     "residual": -0.166,
+     "weight": 0.42
+    },
+    {
+     "station": "PMD",
+     "phase": "P",
+     "time": 1793029310.65,
+     "residual": 0.097,
+     "weight": 1.2
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1793029314.6,
+     "residual": -0.13,
+     "weight": 0.6
+    },
+    {
+     "station": "DGR",
+     "phase": "P",
+     "time": 1793029310.3,
+     "residual": -0.001,
+     "weight": 1.2
+    },
+    {
+     "station": "DGR",
+     "phase": "S",
+     "time": 1793029314.24,
+     "residual": -0.055,
+     "weight": 0.27
+    },
+    {
+     "station": "PALA",
+     "phase": "P",
+     "time": 1793029311.32,
+     "residual": 0.387,
+     "weight": 1.2
+    },
+    {
+     "station": "RHR",
+     "phase": "P",
+     "time": 1793029313.54,
+     "residual": -0.048,
+     "weight": 0.51
+    },
+    {
+     "station": "RHR",
+     "phase": "S",
+     "time": 1793029319.74,
+     "residual": -0.24,
+     "weight": 0.54
+    }
+   ],
+   "id": "MB20261026154144"
+  },
+  {
+   "origin": "2026-10-26T17:16:00.951Z",
+   "origin_epoch": 1793034960.9510553,
+   "lat": 33.45548,
+   "lon": -116.66036,
+   "depth": 7.0,
+   "ml": 0.27,
+   "n_ml": 12,
+   "rms": 0.148,
+   "err_h": 0.95,
+   "err_z": 5.0,
+   "gap": 162,
+   "n_p": 4,
+   "n_s": 6,
+   "stack": 7.2,
+   "type": "earthquake",
+   "quality": "C",
+   "quarry_km": null,
+   "local_time": "2026-10-26 10:16:00 PDT",
+   "trigger_stations": [
+    "ANG",
+    "CSH",
+    "IDY",
+    "PMD"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "S",
+     "time": 1793034966.02,
+     "residual": 0.268,
+     "weight": 0.31
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1793034965.22,
+     "residual": 0.004,
+     "weight": 0.51
+    },
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1793034968.26,
+     "residual": -0.069,
+     "weight": 0.6
+    },
+    {
+     "station": "IDY",
+     "phase": "P",
+     "time": 1793034967.2,
+     "residual": 0.258,
+     "weight": 0.63
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1793034964.0,
+     "residual": 0.002,
+     "weight": 0.71
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1793034966.01,
+     "residual": -0.213,
+     "weight": 0.44
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1793034968.17,
+     "residual": -0.199,
+     "weight": 0.37
+    },
+    {
+     "station": "MTG",
+     "phase": "P",
+     "time": 1793034966.22,
+     "residual": 0.045,
+     "weight": 0.49
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1793034969.92,
+     "residual": -0.068,
+     "weight": 0.29
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1793034971.19,
+     "residual": -0.002,
+     "weight": 0.39
+    }
+   ],
+   "id": "MB20261026171600"
+  },
+  {
+   "origin": "2026-10-26T19:59:50.779Z",
+   "origin_epoch": 1793044790.779139,
+   "lat": 33.32957,
+   "lon": -117.14828,
+   "depth": 4.0,
+   "ml": 1.31,
+   "n_ml": 11,
+   "rms": 0.176,
+   "err_h": 0.92,
+   "err_z": 0.87,
+   "gap": 169,
+   "n_p": 6,
+   "n_s": 8,
+   "stack": 10.2,
+   "type": "blast",
+   "quality": "A",
+   "quarry_km": 1.0,
+   "local_time": "2026-10-26 12:59:50 PDT",
+   "trigger_stations": [
+    "ANG",
+    "DGR",
+    "MTG",
+    "PALA",
+    "PLM",
+    "RHR"
+   ],
+   "picks": [
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1793044801.71,
+     "residual": 0.162,
+     "weight": 0.98
+    },
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1793044809.44,
+     "residual": 0.031,
+     "weight": 0.36
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1793044797.44,
+     "residual": -0.019,
+     "weight": 0.47
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1793044802.3,
+     "residual": -0.035,
+     "weight": 0.46
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1793044799.8,
+     "residual": 0.104,
+     "weight": 0.24
+    },
+    {
+     "station": "MTG",
+     "phase": "P",
+     "time": 1793044799.31,
+     "residual": -0.015,
+     "weight": 0.83
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1793044805.74,
+     "residual": 0.177,
+     "weight": 0.33
+    },
+    {
+     "station": "DGR",
+     "phase": "P",
+     "time": 1793044797.54,
+     "residual": 0.009,
+     "weight": 0.66
+    },
+    {
+     "station": "DGR",
+     "phase": "S",
+     "time": 1793044802.24,
+     "residual": -0.22,
+     "weight": 0.31
+    },
+    {
+     "station": "PALA",
+     "phase": "P",
+     "time": 1793044793.16,
+     "residual": -0.134,
+     "weight": 0.93
+    },
+    {
+     "station": "PALA",
+     "phase": "S",
+     "time": 1793044795.09,
+     "residual": -0.04,
+     "weight": 0.6
+    },
+    {
+     "station": "RHR",
+     "phase": "P",
+     "time": 1793044791.98,
+     "residual": -0.009,
+     "weight": 1.2
+    },
+    {
+     "station": "RHR",
+     "phase": "S",
+     "time": 1793044793.43,
+     "residual": 0.558,
+     "weight": 0.27
+    },
+    {
+     "station": "MOR",
+     "phase": "S",
+     "time": 1793044797.67,
+     "residual": 0.557,
+     "weight": 0.29
+    }
+   ],
+   "id": "MB20261026195950"
+  },
+  {
+   "origin": "2026-10-26T21:03:15.035Z",
+   "origin_epoch": 1793048595.0354786,
+   "lat": 33.84445,
+   "lon": -117.49333,
+   "depth": 1.0,
+   "ml": 1.51,
+   "n_ml": 12,
+   "rms": 0.162,
+   "err_h": 9.83,
+   "err_z": 17.45,
+   "gap": 307,
+   "n_p": 7,
+   "n_s": 7,
+   "stack": 9.49,
+   "type": "blast",
+   "quality": "C",
+   "quarry_km": 0.4,
+   "local_time": "2026-10-26 14:03:15 PDT",
+   "trigger_stations": [
+    "ANG",
+    "CSH",
+    "DGR",
+    "MTG",
+    "PALA",
+    "PLM",
+    "PMD",
+    "RHR"
+   ],
+   "picks": [
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1793048609.9,
+     "residual": 0.0,
+     "weight": 1.2
+    },
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1793048620.72,
+     "residual": -0.03,
+     "weight": 0.3
+    },
+    {
+     "station": "IDY",
+     "phase": "S",
+     "time": 1793048617.44,
+     "residual": 0.32,
+     "weight": 0.28
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1793048607.63,
+     "residual": -0.227,
+     "weight": 0.51
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1793048616.93,
+     "residual": -0.287,
+     "weight": 0.28
+    },
+    {
+     "station": "PLM",
+     "phase": "P",
+     "time": 1793048608.83,
+     "residual": -0.098,
+     "weight": 0.62
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1793048619.06,
+     "residual": -0.009,
+     "weight": 0.38
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1793048626.13,
+     "residual": 0.02,
+     "weight": 0.27
+    },
+    {
+     "station": "PMD",
+     "phase": "P",
+     "time": 1793048612.97,
+     "residual": 0.208,
+     "weight": 0.89
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1793048625.62,
+     "residual": -0.082,
+     "weight": 0.24
+    },
+    {
+     "station": "DGR",
+     "phase": "P",
+     "time": 1793048604.04,
+     "residual": 0.093,
+     "weight": 0.51
+    },
+    {
+     "station": "PALA",
+     "phase": "P",
+     "time": 1793048606.83,
+     "residual": 0.283,
+     "weight": 0.55
+    },
+    {
+     "station": "PALA",
+     "phase": "S",
+     "time": 1793048615.15,
+     "residual": 0.2,
+     "weight": 0.35
+    },
+    {
+     "station": "RHR",
+     "phase": "P",
+     "time": 1793048606.79,
+     "residual": -0.0,
+     "weight": 0.72
+    }
+   ],
+   "id": "MB20261026210315"
+  },
+  {
+   "origin": "2026-10-26T21:33:20.775Z",
+   "origin_epoch": 1793050400.7758632,
+   "lat": 33.54057,
+   "lon": -116.71137,
+   "depth": 7.06,
+   "ml": 1.77,
+   "n_ml": 12,
+   "rms": 0.147,
+   "err_h": 0.38,
+   "err_z": 1.13,
+   "gap": 109,
+   "n_p": 9,
+   "n_s": 10,
+   "stack": 14.72,
+   "type": "earthquake",
+   "quality": "A",
+   "quarry_km": null,
+   "local_time": "2026-10-26 14:33:20 PDT",
+   "trigger_stations": [
+    "ANG",
+    "BOR",
+    "CSH",
+    "DGR",
+    "DNR",
+    "IDY",
+    "MTG",
+    "PALA",
+    "PLM",
+    "PMD",
+    "RHR"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "P",
+     "time": 1793050402.99,
+     "residual": 0.096,
+     "weight": 1.2
+    },
+    {
+     "station": "DNR",
+     "phase": "S",
+     "time": 1793050404.51,
+     "residual": 0.07,
+     "weight": 0.51
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1793050404.03,
+     "residual": -0.061,
+     "weight": 1.2
+    },
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1793050406.24,
+     "residual": -0.271,
+     "weight": 0.6
+    },
+    {
+     "station": "IDY",
+     "phase": "S",
+     "time": 1793050408.35,
+     "residual": -0.094,
+     "weight": 0.5
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1793050403.2,
+     "residual": 0.091,
+     "weight": 1.2
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1793050404.77,
+     "residual": -0.042,
+     "weight": 0.6
+    },
+    {
+     "station": "PLM",
+     "phase": "P",
+     "time": 1793050405.57,
+     "residual": 0.006,
+     "weight": 1.2
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1793050408.68,
+     "residual": -0.38,
+     "weight": 0.6
+    },
+    {
+     "station": "MTG",
+     "phase": "P",
+     "time": 1793050407.69,
+     "residual": 0.122,
+     "weight": 1.2
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1793050412.37,
+     "residual": -0.157,
+     "weight": 0.55
+    },
+    {
+     "station": "BOR",
+     "phase": "P",
+     "time": 1793050408.01,
+     "residual": 0.224,
+     "weight": 1.2
+    },
+    {
+     "station": "BOR",
+     "phase": "S",
+     "time": 1793050412.66,
+     "residual": -0.243,
+     "weight": 0.46
+    },
+    {
+     "station": "PMD",
+     "phase": "P",
+     "time": 1793050406.66,
+     "residual": 0.07,
+     "weight": 1.2
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1793050410.65,
+     "residual": -0.184,
+     "weight": 0.6
+    },
+    {
+     "station": "DGR",
+     "phase": "P",
+     "time": 1793050406.29,
+     "residual": 0.104,
+     "weight": 1.2
+    },
+    {
+     "station": "DGR",
+     "phase": "S",
+     "time": 1793050410.06,
+     "residual": -0.075,
+     "weight": 0.27
+    },
+    {
+     "station": "RHR",
+     "phase": "P",
+     "time": 1793050409.52,
+     "residual": 0.072,
+     "weight": 0.52
+    },
+    {
+     "station": "RHR",
+     "phase": "S",
+     "time": 1793050415.67,
+     "residual": -0.109,
+     "weight": 0.6
+    }
+   ],
+   "id": "MB20261026213320"
+  },
+  {
+   "origin": "2026-10-26T22:35:01.177Z",
+   "origin_epoch": 1793054101.1777127,
+   "lat": 33.67789,
+   "lon": -116.75903,
+   "depth": 18.91,
+   "ml": 1.98,
+   "n_ml": 12,
+   "rms": 0.171,
+   "err_h": 0.71,
+   "err_z": 1.02,
+   "gap": 193,
+   "n_p": 10,
+   "n_s": 10,
+   "stack": 16.46,
+   "type": "earthquake",
+   "quality": "A",
+   "quarry_km": null,
+   "local_time": "2026-10-26 15:35:01 PDT",
+   "trigger_stations": [
+    "ANG",
+    "BOR",
+    "CSH",
+    "DGR",
+    "DNR",
+    "MTG",
+    "PALA",
+    "PLM",
+    "PMD",
+    "RHR"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "P",
+     "time": 1793054105.89,
+     "residual": 0.301,
+     "weight": 1.2
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1793054105.42,
+     "residual": -0.07,
+     "weight": 1.2
+    },
+    {
+     "station": "CSH",
+     "phase": "S",
+     "time": 1793054108.47,
+     "residual": -0.167,
+     "weight": 0.6
+    },
+    {
+     "station": "IDY",
+     "phase": "S",
+     "time": 1793054107.63,
+     "residual": 0.046,
+     "weight": 0.58
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1793054105.92,
+     "residual": 0.056,
+     "weight": 1.2
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1793054109.2,
+     "residual": -0.084,
+     "weight": 0.6
+    },
+    {
+     "station": "PLM",
+     "phase": "P",
+     "time": 1793054108.24,
+     "residual": -0.047,
+     "weight": 1.2
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1793054113.39,
+     "residual": -0.087,
+     "weight": 0.47
+    },
+    {
+     "station": "MTG",
+     "phase": "P",
+     "time": 1793054110.72,
+     "residual": 0.078,
+     "weight": 1.2
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1793054117.44,
+     "residual": -0.111,
+     "weight": 0.59
+    },
+    {
+     "station": "BOR",
+     "phase": "P",
+     "time": 1793054110.84,
+     "residual": 0.163,
+     "weight": 1.2
+    },
+    {
+     "station": "BOR",
+     "phase": "S",
+     "time": 1793054117.59,
+     "residual": -0.022,
+     "weight": 0.5
+    },
+    {
+     "station": "PMD",
+     "phase": "P",
+     "time": 1793054107.7,
+     "residual": -0.079,
+     "weight": 1.2
+    },
+    {
+     "station": "PMD",
+     "phase": "S",
+     "time": 1793054112.38,
+     "residual": -0.219,
+     "weight": 0.6
+    },
+    {
+     "station": "DGR",
+     "phase": "P",
+     "time": 1793054106.23,
+     "residual": 0.015,
+     "weight": 1.2
+    },
+    {
+     "station": "DGR",
+     "phase": "S",
+     "time": 1793054109.84,
+     "residual": -0.053,
+     "weight": 0.6
+    },
+    {
+     "station": "PALA",
+     "phase": "P",
+     "time": 1793054108.81,
+     "residual": 0.219,
+     "weight": 1.2
+    },
+    {
+     "station": "PALA",
+     "phase": "S",
+     "time": 1793054114.48,
+     "residual": 0.477,
+     "weight": 0.32
+    },
+    {
+     "station": "RHR",
+     "phase": "P",
+     "time": 1793054110.77,
+     "residual": -0.253,
+     "weight": 1.2
+    },
+    {
+     "station": "RHR",
+     "phase": "S",
+     "time": 1793054117.87,
+     "residual": -0.341,
+     "weight": 0.6
+    }
+   ],
+   "id": "MB20261026223501"
+  },
+  {
+   "origin": "2026-10-26T23:25:40.146Z",
+   "origin_epoch": 1793057140.1463873,
+   "lat": 33.27785,
+   "lon": -116.27488,
+   "depth": 6.5,
+   "ml": 1.09,
+   "n_ml": 12,
+   "rms": 0.193,
+   "err_h": 1.72,
+   "err_z": 5.3,
+   "gap": 302,
+   "n_p": 6,
+   "n_s": 8,
+   "stack": 9.48,
+   "type": "earthquake",
+   "quality": "A",
+   "quarry_km": null,
+   "local_time": "2026-10-26 16:25:40 PDT",
+   "trigger_stations": [
+    "BOR",
+    "CSH",
+    "DNR",
+    "MTG",
+    "PMD"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "P",
+     "time": 1793057148.1,
+     "residual": -0.075,
+     "weight": 0.47
+    },
+    {
+     "station": "DNR",
+     "phase": "S",
+     "time": 1793057154.21,
+     "residual": 0.174,
+     "weight": 0.25
+    },
+    {
+     "station": "IDY",
+     "phase": "S",
+     "time": 1793057159.75,
+     "residual": 0.063,
+     "weight": 0.25
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1793057149.5,
+     "residual": -0.131,
+     "weight": 0.49
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1793057155.99,
+     "residual": -0.564,
+     "weight": 0.26
+    },
+    {
+     "station": "PLM",
+     "phase": "P",
+     "time": 1793057149.7,
+     "residual": 0.002,
+     "weight": 0.59
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1793057156.67,
+     "residual": -0.001,
+     "weight": 0.26
+    },
+    {
+     "station": "MTG",
+     "phase": "P",
+     "time": 1793057146.52,
+     "residual": 0.029,
+     "weight": 0.66
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1793057151.11,
+     "residual": -0.012,
+     "weight": 0.6
+    },
+    {
+     "station": "BOR",
+     "phase": "P",
+     "time": 1793057142.79,
+     "residual": -0.011,
+     "weight": 0.88
+    },
+    {
+     "station": "BOR",
+     "phase": "S",
+     "time": 1793057144.74,
+     "residual": 0.001,
+     "weight": 0.6
+    },
+    {
+     "station": "PALA",
+     "phase": "P",
+     "time": 1793057152.41,
+     "residual": 0.36,
+     "weight": 0.67
+    },
+    {
+     "station": "PALA",
+     "phase": "S",
+     "time": 1793057161.17,
+     "residual": 0.43,
+     "weight": 0.24
+    },
+    {
+     "station": "RHR",
+     "phase": "S",
+     "time": 1793057163.84,
+     "residual": -0.171,
+     "weight": 0.33
+    }
+   ],
+   "id": "MB20261026232540"
+  },
+  {
+   "origin": "2026-10-26T23:56:55.825Z",
+   "origin_epoch": 1793059015.8259933,
+   "lat": 33.27785,
+   "lon": -116.23714,
+   "depth": 6.75,
+   "ml": 1.28,
+   "n_ml": 12,
+   "rms": 0.184,
+   "err_h": 1.41,
+   "err_z": 7.26,
+   "gap": 296,
+   "n_p": 6,
+   "n_s": 7,
+   "stack": 10.51,
+   "type": "earthquake",
+   "quality": "A",
+   "quarry_km": null,
+   "local_time": "2026-10-26 16:56:55 PDT",
+   "trigger_stations": [
+    "BOR",
+    "DGR",
+    "IDY",
+    "MTG",
+    "PMD"
+   ],
+   "picks": [
+    {
+     "station": "DNR",
+     "phase": "S",
+     "time": 1793059030.42,
+     "residual": -0.003,
+     "weight": 0.6
+    },
+    {
+     "station": "CSH",
+     "phase": "P",
+     "time": 1793059025.01,
+     "residual": 0.05,
+     "weight": 0.49
+    },
+    {
+     "station": "ANG",
+     "phase": "P",
+     "time": 1793059025.81,
+     "residual": 0.0,
+     "weight": 1.17
+    },
+    {
+     "station": "ANG",
+     "phase": "S",
+     "time": 1793059032.56,
+     "residual": -0.538,
+     "weight": 0.54
+    },
+    {
+     "station": "PLM",
+     "phase": "P",
+     "time": 1793059025.97,
+     "residual": 0.042,
+     "weight": 0.68
+    },
+    {
+     "station": "PLM",
+     "phase": "S",
+     "time": 1793059033.03,
+     "residual": -0.273,
+     "weight": 0.36
+    },
+    {
+     "station": "MTG",
+     "phase": "P",
+     "time": 1793059022.66,
+     "residual": -0.052,
+     "weight": 1.2
+    },
+    {
+     "station": "MTG",
+     "phase": "S",
+     "time": 1793059027.79,
+     "residual": 0.052,
+     "weight": 0.6
+    },
+    {
+     "station": "BOR",
+     "phase": "P",
+     "time": 1793059019.03,
+     "residual": -0.002,
+     "weight": 0.93
+    },
+    {
+     "station": "BOR",
+     "phase": "S",
+     "time": 1793059021.55,
+     "residual": 0.178,
+     "weight": 0.51
+    },
+    {
+     "station": "PALA",
+     "phase": "P",
+     "time": 1793059028.45,
+     "residual": 0.172,
+     "weight": 1.2
+    },
+    {
+     "station": "PALA",
+     "phase": "S",
+     "time": 1793059037.78,
+     "residual": 0.412,
+     "weight": 0.35
+    },
+    {
+     "station": "RHR",
+     "phase": "S",
+     "time": 1793059040.58,
+     "residual": -0.073,
+     "weight": 0.33
+    }
+   ],
+   "id": "MB20261026235655"
+  }
+ ]
+}

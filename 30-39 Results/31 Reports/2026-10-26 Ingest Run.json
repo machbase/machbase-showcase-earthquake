@@ -1,0 +1,229 @@
+{
+  "summary": {
+    "day": "2026-10-26",
+    "files": 36,
+    "rows": 310208413,
+    "wall_seconds": 773.2,
+    "rows_per_second": 401218,
+    "workers": 6,
+    "chunk_rows": 500000
+  },
+  "files": [
+    {
+      "file": "2026-10-26 CI.ANG.HHE.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 115.5
+    },
+    {
+      "file": "2026-10-26 CI.ANG.HHN.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 112.2
+    },
+    {
+      "file": "2026-10-26 CI.ANG.HHZ.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 115.4
+    },
+    {
+      "file": "2026-10-26 CI.BOR.HHE.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 118.5
+    },
+    {
+      "file": "2026-10-26 CI.BOR.HHN.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 115.4
+    },
+    {
+      "file": "2026-10-26 CI.BOR.HHZ.mseed",
+      "rows": 8640001,
+      "segments": 1,
+      "seconds": 116.0
+    },
+    {
+      "file": "2026-10-26 CI.CSH.HHE.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 134.4
+    },
+    {
+      "file": "2026-10-26 CI.CSH.HHN.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 130.6
+    },
+    {
+      "file": "2026-10-26 CI.CSH.HHZ.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 129.9
+    },
+    {
+      "file": "2026-10-26 CI.DGR.HHE.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 150.2
+    },
+    {
+      "file": "2026-10-26 CI.DGR.HHN.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 187.7
+    },
+    {
+      "file": "2026-10-26 CI.DGR.HHZ.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 128.6
+    },
+    {
+      "file": "2026-10-26 CI.DNR.HHE.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 176.8
+    },
+    {
+      "file": "2026-10-26 CI.DNR.HHN.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 194.3
+    },
+    {
+      "file": "2026-10-26 CI.DNR.HHZ.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 174.8
+    },
+    {
+      "file": "2026-10-26 CI.IDY.HHE.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 167.8
+    },
+    {
+      "file": "2026-10-26 CI.IDY.HHN.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 149.4
+    },
+    {
+      "file": "2026-10-26 CI.IDY.HHZ.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 126.2
+    },
+    {
+      "file": "2026-10-26 CI.MOR.HHE.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 116.2
+    },
+    {
+      "file": "2026-10-26 CI.MOR.HHN.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 125.2
+    },
+    {
+      "file": "2026-10-26 CI.MOR.HHZ.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 127.8
+    },
+    {
+      "file": "2026-10-26 CI.MTG.HHE.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 128.8
+    },
+    {
+      "file": "2026-10-26 CI.MTG.HHN.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 145.7
+    },
+    {
+      "file": "2026-10-26 CI.MTG.HHZ.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 129.2
+    },
+    {
+      "file": "2026-10-26 CI.PALA.HHE.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 107.9
+    },
+    {
+      "file": "2026-10-26 CI.PALA.HHN.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 103.1
+    },
+    {
+      "file": "2026-10-26 CI.PALA.HHZ.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 104.7
+    },
+    {
+      "file": "2026-10-26 CI.PLM.HHE.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 106.2
+    },
+    {
+      "file": "2026-10-26 CI.PLM.HHN.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 105.6
+    },
+    {
+      "file": "2026-10-26 CI.PLM.HHZ.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 99.0
+    },
+    {
+      "file": "2026-10-26 CI.PMD.HHE.mseed",
+      "rows": 8362804,
+      "segments": 33,
+      "seconds": 98.0
+    },
+    {
+      "file": "2026-10-26 CI.PMD.HHN.mseed",
+      "rows": 8362804,
+      "segments": 33,
+      "seconds": 95.2
+    },
+    {
+      "file": "2026-10-26 CI.PMD.HHZ.mseed",
+      "rows": 8362804,
+      "segments": 33,
+      "seconds": 92.0
+    },
+    {
+      "file": "2026-10-26 CI.RHR.HHE.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 90.4
+    },
+    {
+      "file": "2026-10-26 CI.RHR.HHN.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 79.2
+    },
+    {
+      "file": "2026-10-26 CI.RHR.HHZ.mseed",
+      "rows": 8640000,
+      "segments": 1,
+      "seconds": 71.7
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"name":"earthquake-demo-video","private":true,"type":"module","dependencies":{"obs-websocket-js":"^5.0.8","puppeteer":"^26.0.0"}}

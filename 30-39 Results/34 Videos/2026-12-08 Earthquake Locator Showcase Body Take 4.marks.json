@@ -1,0 +1,309 @@
+{
+  "facts": {
+    "stations": 12,
+    "events": 33,
+    "samples": "310 M",
+    "millions": 310,
+    "scan": "0.34",
+    "usgs": 33,
+    "matched": 24,
+    "median": "1.1"
+  },
+  "values": {
+    "replay1Start": 32725,
+    "replay1Pause": 56824,
+    "pauseT": 1793016166320,
+    "pauseClock": "12:02:46",
+    "n": "100,800",
+    "ms": "337",
+    "km": "0.9",
+    "hint": "P pick S pick · 100,800 samples in 337 ms",
+    "replay2Start": 111409,
+    "replay2Clock": "12:05:46",
+    "replay2End": 135215
+  },
+  "holdMs": 2000,
+  "marks": [
+    {
+      "scene": "a",
+      "title": "Overview",
+      "start": 2717
+    },
+    {
+      "scene": "b",
+      "title": "Replay",
+      "start": 22061
+    },
+    {
+      "scene": "c",
+      "title": "One event",
+      "start": 61519
+    },
+    {
+      "scene": "d",
+      "title": "USGS position",
+      "start": 90854
+    },
+    {
+      "scene": "e",
+      "title": "Close",
+      "start": 113154
+    },
+    {
+      "scene": "end",
+      "start": 138429
+    }
+  ],
+  "cursor": [
+    {
+      "t": 0,
+      "x": 960,
+      "y": 420,
+      "action": "move",
+      "start": 0
+    },
+    {
+      "t": 3652,
+      "x": 630,
+      "y": 341,
+      "action": "move",
+      "start": 2735
+    },
+    {
+      "t": 9148,
+      "x": 467,
+      "y": 31,
+      "action": "move",
+      "start": 8246
+    },
+    {
+      "t": 16667,
+      "x": 819,
+      "y": 347,
+      "action": "move",
+      "start": 15751
+    },
+    {
+      "t": 19773,
+      "x": 1752,
+      "y": 21,
+      "action": "move",
+      "start": 18658
+    },
+    {
+      "t": 22985,
+      "x": 241,
+      "y": 703,
+      "action": "move",
+      "start": 22074
+    },
+    {
+      "t": 26670,
+      "x": 393,
+      "y": 703,
+      "action": "move",
+      "start": 25768
+    },
+    {
+      "t": 32378,
+      "x": 241,
+      "y": 703,
+      "action": "move",
+      "start": 31573
+    },
+    {
+      "t": 32641,
+      "x": 241,
+      "y": 703,
+      "action": "click"
+    },
+    {
+      "t": 56735,
+      "x": 241,
+      "y": 703,
+      "action": "click"
+    },
+    {
+      "t": 59258,
+      "x": 670,
+      "y": 703,
+      "action": "move",
+      "start": 58345
+    },
+    {
+      "t": 59523,
+      "x": 670,
+      "y": 703,
+      "action": "click"
+    },
+    {
+      "t": 62835,
+      "x": 759,
+      "y": 332,
+      "action": "move",
+      "start": 61522
+    },
+    {
+      "t": 63094,
+      "x": 759,
+      "y": 332,
+      "action": "click"
+    },
+    {
+      "t": 72058,
+      "x": 1648,
+      "y": 21,
+      "action": "move",
+      "start": 71144
+    },
+    {
+      "t": 76365,
+      "x": 1856,
+      "y": 873,
+      "action": "move",
+      "start": 75455
+    },
+    {
+      "t": 81858,
+      "x": 488,
+      "y": 920,
+      "action": "move",
+      "start": 80956
+    },
+    {
+      "t": 85577,
+      "x": 1632,
+      "y": 630,
+      "action": "move",
+      "start": 84674
+    },
+    {
+      "t": 91762,
+      "x": 617,
+      "y": 31,
+      "action": "move",
+      "start": 90859
+    },
+    {
+      "t": 93469,
+      "x": 617,
+      "y": 31,
+      "action": "click"
+    },
+    {
+      "t": 96068,
+      "x": 771,
+      "y": 346,
+      "action": "move",
+      "start": 95161
+    },
+    {
+      "t": 101670,
+      "x": 1632,
+      "y": 651,
+      "action": "move",
+      "start": 100766
+    },
+    {
+      "t": 109982,
+      "x": 241,
+      "y": 703,
+      "action": "move",
+      "start": 109079
+    },
+    {
+      "t": 110242,
+      "x": 241,
+      "y": 703,
+      "action": "click"
+    },
+    {
+      "t": 111054,
+      "x": 982,
+      "y": 786,
+      "action": "move",
+      "start": 110324
+    },
+    {
+      "t": 111314,
+      "x": 982,
+      "y": 786,
+      "action": "click"
+    },
+    {
+      "t": 112133,
+      "x": 241,
+      "y": 703,
+      "action": "move",
+      "start": 111414
+    }
+  ],
+  "subtitles": [
+    {
+      "en": "This map shows one day of earthquakes in Southern California.",
+      "ko": "지도에 보이는 것은 남부 캘리포니아에서 하루 동안 일어난 지진입니다.",
+      "start": 2717,
+      "end": 7517
+    },
+    {
+      "en": "The data is one day of public recordings from the Southern California Earthquake Data Center.",
+      "ko": "데이터는 남부 캘리포니아 지진 데이터 센터(SCEDC)가 공개한 하루치 기록을 사용했습니다.",
+      "start": 8240,
+      "end": 15040
+    },
+    {
+      "en": "12 stations recorded the ground motion, and the app located 33 events.",
+      "ko": "12개 관측소가 지면의 움직임을 기록했고, 앱은 이 기록에서 33건의 이벤트를 찾아냈습니다.",
+      "start": 15749,
+      "end": 21349
+    },
+    {
+      "en": "You can press this button to replay the day, and you can change the speed here. It is now set to 1,800 times real speed.",
+      "ko": "이 버튼을 누르면 하루를 다시 재생할 수 있고, 여기에서 속도를 바꿀 수 있습니다. 지금은 실제의 1,800배로 설정되어 있습니다.",
+      "start": 22062,
+      "end": 32862
+    },
+    {
+      "en": "You can click an event on the map to see its waveforms.",
+      "ko": "지도에서 이벤트를 클릭하면 그 이벤트의 파형을 볼 수 있습니다.",
+      "start": 61520,
+      "end": 67120
+    },
+    {
+      "en": "The screen shows the information about the data. Machbase Neo stores 310 million samples for this day, and the 100,800 samples of this event came back in 337 milliseconds.",
+      "ko": "화면에서 데이터에 대한 정보를 확인할 수 있습니다. Machbase Neo에는 하루치 샘플 약 3억 1천만 개가 저장되어 있고, 이 이벤트의 샘플 100,800개는 337밀리초 만에 불러왔습니다.",
+      "start": 67835,
+      "end": 80235
+    },
+    {
+      "en": "The marks are the P and S wave arrivals. From these arrival times, the app calculates the position and the depth.",
+      "ko": "파형 위의 표시는 P파와 S파가 도착한 시각이고, 앱은 이 도착 시각으로 지진의 위치와 깊이를 계산했습니다.",
+      "start": 80953,
+      "end": 90153
+    },
+    {
+      "en": "To check this position, you can switch on USGS position. The blue rings show the positions from the official USGS catalog.",
+      "ko": "이 위치가 정확한지는 USGS position 스위치를 켜서 확인할 수 있습니다. 파란 원이 공식 USGS 목록에 올라 있는 위치입니다.",
+      "start": 90855,
+      "end": 100055
+    },
+    {
+      "en": "For this event, the difference is 0.9 kilometers. Across the day, the median is 1.1 kilometers.",
+      "ko": "이 이벤트에서는 0.9킬로미터 차이가 났고, 하루 전체로 보면 중앙값은 1.1킬로미터였습니다.",
+      "start": 100761,
+      "end": 107961
+    },
+    {
+      "en": "With this app, you can analyze a massive amount of seismic data and follow each earthquake in it.",
+      "ko": "이 앱을 사용하면 방대한 양의 지진계 데이터를 분석하고, 그 안의 지진을 하나하나 살펴볼 수 있습니다.",
+      "start": 113154,
+      "end": 121154
+    },
+    {
+      "en": "This is possible because of Machbase Neo's fast ingestion and efficient queries.",
+      "ko": "이 모든 것은 Machbase Neo의 빠른 데이터 수집과 효율적인 쿼리 성능 덕분에 가능했습니다.",
+      "start": 121858,
+      "end": 127458
+    }
+  ]
+}
