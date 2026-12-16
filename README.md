@@ -6,16 +6,16 @@ The official USGS position can be shown next to each event for comparison (toggl
 First test (2026-10-26, 12 stations, 310 million rows): 24 of 33 USGS events found (13 of 14 at M 1.0 and more),
 median position difference 1.1 km. See `30-39 Results/31 Reports/2026-12-07 First Test Report.md`.
 
-## Run
+## Prerequisites
 
-You need:
-
-- Windows and [uv](https://docs.astral.sh/uv/) (it installs Python 3.14).
+- Windows.
+- [uv](https://docs.astral.sh/uv/). It installs Python 3.14 in step 1 of Run.
 - Machbase Neo 8.7.3 for Windows: [machbase-neo-v8.7.3-windows-amd64.zip](https://github.com/machbase/neo-server/releases/tag/v8.7.3).
   Extract it in your Downloads folder, or give its path to `start-neo.ps1` with `-Neo`.
+- **A running Machbase Neo server.** The Python steps do not start Neo. They connect to it at http://127.0.0.1:5654.
+  Start Neo in step 2 of Run, and keep it running. If Neo is not running, the steps stop with a message.
 
-**Machbase Neo must be running before you start the pipeline.** The Python steps do not start Neo.
-They connect to it at http://127.0.0.1:5654. If Neo is not running, they stop with a message.
+## Run
 
 1. Install the Python packages (one time):
 
