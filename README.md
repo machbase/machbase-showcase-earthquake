@@ -8,45 +8,79 @@ median position difference 1.1 km. See `30-39 Results/31 Reports/2026-12-07 Firs
 
 ## Prerequisites
 
-- Windows.
-- [uv](https://docs.astral.sh/uv/). It installs Python 3.14 in step 1 of Run.
-- Machbase Neo 8.7.3 for Windows: [machbase-neo-v8.7.3-windows-amd64.zip](https://github.com/machbase/neo-server/releases/tag/v8.7.3).
-  Extract it in your Downloads folder, or give its path to `start-neo.ps1` with `-Neo`.
-- **A running Machbase Neo server.** The Python steps do not start Neo. They connect to it at http://127.0.0.1:5654.
-  Start Neo in step 2 of Run, and keep it running. If Neo is not running, the steps stop with a message.
+- Windows
+- [uv](https://docs.astral.sh/uv/)
+- [Machbase Neo 8.7.3 for Windows](https://github.com/machbase/neo-server/releases/tag/v8.7.3)
+- About 7 GB of free disk space and 6 GB of free memory
 
 ## Run
 
-1. Install the Python packages (one time):
+### 1. Install the Python packages (one time)
 
-   ```powershell
-   uv venv .venv --python 3.14
-   uv pip install --python .venv\Scripts\python.exe obspy numpy scipy pandas requests
-   ```
+```powershell
+uv venv .venv --python 3.14
+uv pip install --python .venv\Scripts\python.exe obspy numpy scipy pandas requests
+```
 
-2. Start Neo in a separate PowerShell window. Keep this window open while you work:
+### 2. Set up Machbase Neo (one time)
 
-   ```powershell
-   & ".\20-29 Code\21 Pipeline\start-neo.ps1"
-   ```
+1. Download `machbase-neo-v8.7.3-windows-amd64.zip` from the [release page](https://github.com/machbase/neo-server/releases/tag/v8.7.3).
+2. Extract it in your Downloads folder. The server is then at
+   `Downloads\machbase-neo-v8.7.3-windows-amd64\machbase-neo-v8.7.3-windows-amd64\machbase-neo.exe`.
 
-   If Neo is not in your Downloads folder, add `-Neo "C:\path\to\machbase-neo.exe"`.
-   If PowerShell blocks the script, use `powershell -ExecutionPolicy Bypass -File ".\20-29 Code\21 Pipeline\start-neo.ps1"`.
+If you extract it to a different folder, add `-Neo "<folder>\machbase-neo.exe"` to the command in step 3.
+Neo keeps the data in `%USERPROFILE%\Documents\GitHub\machbase-earthquake-db`. To use a different folder, add `-Data "<folder>"`.
 
-3. In a second PowerShell window, run the steps in this order:
+### 3. Start the Neo server
 
-   ```powershell
-   cd ".\20-29 Code\21 Pipeline"
-   ..\..\.venv\Scripts\python.exe download.py
-   ..\..\.venv\Scripts\python.exe ingest.py --reset
-   ..\..\.venv\Scripts\python.exe detect.py
-   ..\..\.venv\Scripts\python.exe compare.py
-   ..\..\.venv\Scripts\python.exe load_meta.py
-   ```
+Open a PowerShell window in the repository folder and run:
 
-4. Open http://127.0.0.1:5654/public/earthquake/.
+```powershell
+& ".\20-29 Code\21 Pipeline\start-neo.ps1"
+```
 
-5. To stop Neo, press Ctrl+C in the Neo window.
+Keep this window open. The Python steps do not start Neo. They connect to it at http://127.0.0.1:5654.
+If Neo is not running, the steps stop with a message.
+To check the server, open http://127.0.0.1:5654 in a browser. The Neo web UI opens.
+
+If PowerShell blocks the script, use `powershell -ExecutionPolicy Bypass -File ".\20-29 Code\21 Pipeline\start-neo.ps1"`.
+
+### 4. Add the data to Neo
+
+Open a second PowerShell window in the repository folder and run:
+
+```powershell
+cd ".\20-29 Code\21 Pipeline"
+..\..\.venv\Scripts\python.exe download.py
+..\..\.venv\Scripts\python.exe ingest.py --reset
+```
+
+- `download.py` downloads one day of waveforms (36 files, about 390 MB), the station list and the USGS catalog into `10-19 Data`.
+- `ingest.py --reset` creates the tag table `SEISMIC` with two 1-second rollups and writes 310 million rows into it.
+  This took 13 minutes in the first test. `--reset` deletes the old `SEISMIC` table first.
+
+### 5. Find and locate the events
+
+In the same window, run:
+
+```powershell
+..\..\.venv\Scripts\python.exe detect.py
+..\..\.venv\Scripts\python.exe compare.py
+..\..\.venv\Scripts\python.exe load_meta.py
+```
+
+- `detect.py` writes the events and the P and S picks into the tables `EQ_EVENT` and `EQ_PICK`.
+- `compare.py` compares the events with the USGS catalog.
+- `load_meta.py` writes the stations and the USGS catalog into Neo for the app.
+
+### 6. Open the app
+
+Open http://127.0.0.1:5654/public/earthquake/.
+
+### 7. Stop Neo
+
+Press Ctrl+C in the Neo window. The data stays in the data folder.
+Next time, do step 3 (start Neo) and step 6 (open the app) only.
 
 The test server listens on 127.0.0.1 only and has HTTP token auth off. Do not use these settings on a shared server.
 
