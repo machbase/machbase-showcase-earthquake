@@ -13,7 +13,26 @@ import requests
 import config as C
 
 PARALLEL = 12
-_session = requests.Session()
+
+NOT_RUNNING = (
+    f"Cannot connect to Machbase Neo at {C.NEO}.\n"
+    "Start Neo in a separate PowerShell window, from the repository folder, and keep that window open:\n"
+    '  & ".\\20-29 Code\\21 Pipeline\\start-neo.ps1"\n'
+    "Then run this step again."
+)
+
+
+class _NeoSession(requests.Session):
+    """Session that stops with a clear message when Neo does not answer."""
+
+    def request(self, method, url, *args, **kwargs):
+        try:
+            return super().request(method, url, *args, **kwargs)
+        except requests.ConnectionError:
+            raise SystemExit(NOT_RUNNING) from None
+
+
+_session = _NeoSession()
 _session.mount("http://", requests.adapters.HTTPAdapter(pool_maxsize=PARALLEL))
 if os.environ.get("NEO_TOKEN"):
     _session.headers["Authorization"] = f"Bearer {os.environ['NEO_TOKEN']}"

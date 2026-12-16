@@ -6,6 +6,50 @@ The official USGS position can be shown next to each event for comparison (toggl
 First test (2026-10-26, 12 stations, 310 million rows): 24 of 33 USGS events found (13 of 14 at M 1.0 and more),
 median position difference 1.1 km. See `30-39 Results/31 Reports/2026-12-07 First Test Report.md`.
 
+## Run
+
+You need:
+
+- Windows and [uv](https://docs.astral.sh/uv/) (it installs Python 3.14).
+- Machbase Neo 8.7.3 for Windows: [machbase-neo-v8.7.3-windows-amd64.zip](https://github.com/machbase/neo-server/releases/tag/v8.7.3).
+  Extract it in your Downloads folder, or give its path to `start-neo.ps1` with `-Neo`.
+
+**Machbase Neo must be running before you start the pipeline.** The Python steps do not start Neo.
+They connect to it at http://127.0.0.1:5654. If Neo is not running, they stop with a message.
+
+1. Install the Python packages (one time):
+
+   ```powershell
+   uv venv .venv --python 3.14
+   uv pip install --python .venv\Scripts\python.exe obspy numpy scipy pandas requests
+   ```
+
+2. Start Neo in a separate PowerShell window. Keep this window open while you work:
+
+   ```powershell
+   & ".\20-29 Code\21 Pipeline\start-neo.ps1"
+   ```
+
+   If Neo is not in your Downloads folder, add `-Neo "C:\path\to\machbase-neo.exe"`.
+   If PowerShell blocks the script, use `powershell -ExecutionPolicy Bypass -File ".\20-29 Code\21 Pipeline\start-neo.ps1"`.
+
+3. In a second PowerShell window, run the steps in this order:
+
+   ```powershell
+   cd ".\20-29 Code\21 Pipeline"
+   ..\..\.venv\Scripts\python.exe download.py
+   ..\..\.venv\Scripts\python.exe ingest.py --reset
+   ..\..\.venv\Scripts\python.exe detect.py
+   ..\..\.venv\Scripts\python.exe compare.py
+   ..\..\.venv\Scripts\python.exe load_meta.py
+   ```
+
+4. Open http://127.0.0.1:5654/public/earthquake/.
+
+5. To stop Neo, press Ctrl+C in the Neo window.
+
+The test server listens on 127.0.0.1 only and has HTTP token auth off. Do not use these settings on a shared server.
+
 ## Data
 
 - Waveforms: Southern California Seismic Network (network CI), from the SCEDC FDSN web services. Free, no account.
@@ -27,19 +71,3 @@ median position difference 1.1 km. See `30-39 Results/31 Reports/2026-12-07 Firs
    5. The results go into the tables `EQ_EVENT` and `EQ_PICK`.
 4. `compare.py` matches the events with the USGS catalog (origin time within 3 s).
 5. `load_meta.py` writes the stations and the USGS catalog into Neo for the app.
-
-## Run
-
-```powershell
-uv venv .venv --python 3.14
-uv pip install --python .venv\Scripts\python.exe obspy numpy scipy pandas requests
-```
-
-```powershell
-& ".\20-29 Code\21 Pipeline\start-neo.ps1"
-```
-
-Run the steps from the `20-29 Code\21 Pipeline` folder: `download.py`, `ingest.py --reset`, `detect.py`, `compare.py`, `load_meta.py`.
-Then open http://127.0.0.1:5654/public/earthquake/.
-
-The test server listens on 127.0.0.1 only and has HTTP token auth off. Do not use these settings on a shared server.
